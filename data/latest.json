@@ -1,36 +1,38 @@
 {
- "run_at": "2026-11-28T14:02:54+00:00",
- "date": "2026-11-28",
- "window_from": "2026-11-24",
+ "run_at": "2026-11-29T14:04:27+00:00",
+ "date": "2026-11-29",
+ "window_from": "2026-11-25",
  "first_run": false,
  "sources": {
   "TED": {
    "status": "ok",
-   "matches": 40,
+   "matches": 27,
    "read": null,
-   "seconds": 15
+   "seconds": 16
   },
   "DE oeffentlichevergabe.de": {
-   "status": "chyba",
-   "error": "oeffentlichevergabe.de HTTP 0 pre 2026-11-27"
+   "status": "ok",
+   "matches": 1,
+   "read": 3738,
+   "seconds": 16
   },
   "PL BZP": {
    "status": "ok",
    "matches": 3,
-   "read": 4560,
-   "seconds": 126
+   "read": 3279,
+   "seconds": 158
   },
   "CH simap": {
    "status": "ok",
    "matches": 2,
    "read": 10,
-   "seconds": 30
+   "seconds": 173
   },
   "SK ÚVO vestník": {
    "status": "ok",
    "matches": 0,
    "read": 92,
-   "seconds": 86
+   "seconds": 93
   },
   "SK UVOstat": {
    "status": "vypnuté (chýba API kľúč)"
