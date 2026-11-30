@@ -1,38 +1,38 @@
 {
- "run_at": "2026-11-29T14:04:27+00:00",
- "date": "2026-11-29",
- "window_from": "2026-11-25",
+ "run_at": "2026-11-30T16:38:32+00:00",
+ "date": "2026-11-30",
+ "window_from": "2026-11-26",
  "first_run": false,
  "sources": {
   "TED": {
    "status": "ok",
-   "matches": 27,
+   "matches": 29,
    "read": null,
    "seconds": 16
   },
   "DE oeffentlichevergabe.de": {
    "status": "ok",
    "matches": 1,
-   "read": 3738,
-   "seconds": 16
+   "read": 3210,
+   "seconds": 15
   },
   "PL BZP": {
    "status": "ok",
-   "matches": 3,
-   "read": 3279,
-   "seconds": 158
+   "matches": 1,
+   "read": 3006,
+   "seconds": 138
   },
   "CH simap": {
    "status": "ok",
-   "matches": 2,
-   "read": 10,
-   "seconds": 173
+   "matches": 1,
+   "read": 8,
+   "seconds": 144
   },
   "SK ÚVO vestník": {
    "status": "ok",
    "matches": 0,
-   "read": 92,
-   "seconds": 93
+   "read": 64,
+   "seconds": 47
   },
   "SK UVOstat": {
    "status": "vypnuté (chýba API kľúč)"
@@ -41,6 +41,197 @@
    "status": "vypnuté (chýba API kľúč)"
   }
  },
- "new_count": 0,
- "new": []
+ "new_count": 10,
+ "new": [
+  {
+   "id": "TED-829670-2026",
+   "source": "TED",
+   "country": "AT",
+   "title": "Austria – Non-piloted aircraft – Drohnen bis 25 kg",
+   "buyer": "LPD Stmk",
+   "published": "2026-11-30",
+   "deadline": "",
+   "cpv": [
+    "34711200"
+   ],
+   "link": "https://ted.europa.eu/en/notice/-/detail/829670-2026",
+   "match": [
+    "dron: „Drohne“"
+   ],
+   "notice_type": "can-standard"
+  },
+  {
+   "id": "TED-829747-2026",
+   "source": "TED",
+   "country": "CZ",
+   "title": "Czechia – Sewer survey services – Čištění potrubí a monitoring s vyhodnocením",
+   "buyer": "Ředitelství silnic a dálnic s. p.",
+   "published": "2026-11-30",
+   "deadline": "",
+   "cpv": [
+    "90000000",
+    "90491000"
+   ],
+   "link": "https://ted.europa.eu/en/notice/-/detail/829747-2026",
+   "match": [
+    "vnútorná inšpekcia/kanalizácia: „monitoring potrub“",
+    "CPV 90491000 – kontrola kanalizácie (sewer inspection)",
+    "CPV 90491000 – kontrola kanalizácie (sewer inspection)"
+   ],
+   "notice_type": "can-standard"
+  },
+  {
+   "id": "TED-830960-2026",
+   "source": "TED",
+   "country": "DE",
+   "title": "Germany – Military electronic systems – Kauf: Abwehr von weitreichenden One-Way-Effectors mit Hubschraubern (VA965)",
+   "buyer": "Planungsamt der Bundeswehr Referat I 1 (4)",
+   "published": "2026-11-30",
+   "deadline": "",
+   "cpv": [
+    "35700000"
+   ],
+   "link": "https://ted.europa.eu/en/notice/-/detail/830960-2026",
+   "match": [
+    "TED fulltext (výraz v texte oznámenia)"
+   ],
+   "notice_type": "can-standard"
+  },
+  {
+   "id": "TED-830611-2026",
+   "source": "TED",
+   "country": "DE",
+   "title": "Germany – Helicopters, aeroplanes, spacecraft and other powered aircraft – Kabelgebundenes Drohnensystem",
+   "buyer": "Bundesrepublik Deutschland, vertreten durch das Bundesministerium des Innern, vertreten durch das Beschaffungsamt des BMI",
+   "published": "2026-11-30",
+   "deadline": "",
+   "cpv": [
+    "34710000",
+    "34711200"
+   ],
+   "link": "https://ted.europa.eu/en/notice/-/detail/830611-2026",
+   "match": [
+    "dron: „Drohne“"
+   ],
+   "notice_type": "can-standard"
+  },
+  {
+   "id": "TED-830612-2026",
+   "source": "TED",
+   "country": "DE",
+   "title": "Germany – Engineering-related scientific and technical services – Vermessungstechnische Straßenbefahrung 2027",
+   "buyer": "Kommunalreferat, Recht und Verwaltung, Zentrale Dienste, Submissionsbüro",
+   "published": "2026-11-30",
+   "deadline": "2026-12-11",
+   "cpv": [
+    "71350000",
+    "71355100",
+    "72316000",
+    "72319000"
+   ],
+   "link": "https://ted.europa.eu/en/notice/-/detail/830612-2026",
+   "match": [
+    "vnútorná inšpekcia/kanalizácia: „befahrung“",
+    "mapovanie: „LiDAR“"
+   ],
+   "notice_type": "cn-standard"
+  },
+  {
+   "id": "TED-829901-2026",
+   "source": "TED",
+   "country": "DE",
+   "title": "Germany – Traffic-flow measuring system – Lieferung, Montage und Inbetriebnahme einer mobilen, modularen Sensorplattform zur Verkehrserfassung auf Basis von Teleskopmasten",
+   "buyer": "Bauhaus-Universität Weimar",
+   "published": "2026-11-30",
+   "deadline": "2027-01-20",
+   "cpv": [
+    "34972000"
+   ],
+   "link": "https://ted.europa.eu/en/notice/-/detail/829901-2026",
+   "match": [
+    "mapovanie: „LiDAR“"
+   ],
+   "notice_type": "cn-standard"
+  },
+  {
+   "id": "TED-828527-2026",
+   "source": "TED",
+   "country": "FI",
+   "title": "Finland – Aerial mapping services – Ilmakuvauspalvelut 2027 - kevätkuvaus",
+   "buyer": "Maanmittauslaitos",
+   "published": "2026-11-30",
+   "deadline": "2026-12-11",
+   "cpv": [
+    "60440000",
+    "71350000",
+    "71354200"
+   ],
+   "link": "https://ted.europa.eu/en/notice/-/detail/828527-2026",
+   "match": [
+    "mapovanie: „fotogram“",
+    "CPV 71354200 – letecké mapovanie",
+    "CPV 71354200 – letecké mapovanie"
+   ],
+   "notice_type": "cn-standard"
+  },
+  {
+   "id": "TED-828233-2026",
+   "source": "TED",
+   "country": "NO",
+   "title": "Norway – Submarines – Long range AUV",
+   "buyer": "NTNU",
+   "published": "2026-11-30",
+   "deadline": "2027-01-07",
+   "cpv": [
+    "35512000",
+    "35512400"
+   ],
+   "link": "https://ted.europa.eu/en/notice/-/detail/828233-2026",
+   "match": [
+    "TED fulltext (výraz v texte oznámenia)"
+   ],
+   "notice_type": "cn-standard"
+  },
+  {
+   "id": "TED-831810-2026",
+   "source": "TED",
+   "country": "PL",
+   "title": "Poland – Construction work – Budowa nowej zajezdni tramwajowej przy ul. Szosa Bydgoska oraz budowa nowej linii tramwajowej na odcinku od pętli Motoarena na zachód Torunia.",
+   "buyer": "Miejski Zakład Komunikacji w Toruniu spółka z ograniczoną odpowiedzialnością",
+   "published": "2026-11-30",
+   "deadline": "2026-12-21",
+   "cpv": [
+    "31174000",
+    "31213100",
+    "31213300",
+    "31682540",
+    "32323500",
+    "32412100",
+    "42961100",
+    "44613110"
+   ],
+   "link": "https://ted.europa.eu/en/notice/-/detail/831810-2026",
+   "match": [
+    "TED fulltext (výraz v texte oznámenia)"
+   ],
+   "notice_type": "cn-standard"
+  },
+  {
+   "id": "TED-830605-2026",
+   "source": "TED",
+   "country": "PL",
+   "title": "Poland – Electronic intelligence system – Zakup systemu detekcji i neutralizacji Bezzałogowych Statków Powietrznych dla PGE GiEK S.A. Oddział: KWB, ELB, KWT, ELT oraz ELO",
+   "buyer": "PGE GÓRNICTWO I ENERGETYKA KONWENCJONALNA SPÓŁKA AKCYJNA",
+   "published": "2026-11-30",
+   "deadline": "2027-01-08",
+   "cpv": [
+    "35721000"
+   ],
+   "link": "https://ted.europa.eu/en/notice/-/detail/830605-2026",
+   "match": [
+    "dron: „Bezzałogow“"
+   ],
+   "notice_type": "cn-standard"
+  }
+ ]
 }
