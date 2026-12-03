@@ -1,0 +1,229 @@
+{
+ "run_at": "2026-12-03T04:39:22+00:00",
+ "date": "2026-12-03",
+ "window_from": "2026-11-29",
+ "first_run": false,
+ "sources": {
+  "TED": {
+   "status": "ok",
+   "matches": 40,
+   "read": null,
+   "seconds": 14
+  },
+  "DE oeffentlichevergabe.de": {
+   "status": "ok",
+   "matches": 1,
+   "read": 2873,
+   "seconds": 13
+  },
+  "PL BZP": {
+   "status": "ok",
+   "matches": 3,
+   "read": 3726,
+   "seconds": 103
+  },
+  "CH simap": {
+   "status": "ok",
+   "matches": 1,
+   "read": 12,
+   "seconds": 30
+  },
+  "SK ÚVO vestník": {
+   "status": "ok",
+   "matches": 0,
+   "read": 85,
+   "seconds": 91
+  },
+  "SK UVOstat": {
+   "status": "vypnuté (chýba API kľúč)"
+  },
+  "NO Doffin": {
+   "status": "vypnuté (chýba API kľúč)"
+  }
+ },
+ "new_count": 10,
+ "new": [
+  {
+   "id": "CH-ca32b167-b60f-4883-977e-c7a83136e3ff",
+   "source": "simap.ch",
+   "country": "CH",
+   "title": "ALS (Airborne Laser Scanning) und Luftbildaufnahmen 2027-2030",
+   "buyer": "Swissgrid AG",
+   "published": "2026-12-03",
+   "deadline": "",
+   "cpv": [],
+   "link": "https://www.simap.ch/de/project-detail/ca32b167-b60f-4883-977e-c7a83136e3ff",
+   "match": [
+    "mapovanie: „Luftbild“"
+   ],
+   "project_number": "42562"
+  },
+  {
+   "id": "TED-839450-2026",
+   "source": "TED",
+   "country": "CZ",
+   "title": "Czechia – Industrial training services – Výcvik pilotů a operátorů bezpilotních letadel na taktickém simulátoru",
+   "buyer": "Česká republika - Ministerstvo obrany",
+   "published": "2026-12-03",
+   "deadline": "2027-01-15",
+   "cpv": [
+    "80531100"
+   ],
+   "link": "https://ted.europa.eu/en/notice/-/detail/839450-2026",
+   "match": [
+    "dron: „bezpilotn“"
+   ],
+   "notice_type": "cn-standard"
+  },
+  {
+   "id": "TED-841306-2026",
+   "source": "TED",
+   "country": "DE",
+   "title": "Germany – Waste disposal site construction work – Deponie Weinstetten 1.BA Teil 1 Infrastruktur",
+   "buyer": "Abfallwirtschaft Landkreis Breisgau-Hochschwarzwald",
+   "published": "2026-12-03",
+   "deadline": "",
+   "cpv": [
+    "45222110"
+   ],
+   "link": "https://ted.europa.eu/en/notice/-/detail/841306-2026",
+   "match": [
+    "TED fulltext (výraz v texte oznámenia)"
+   ],
+   "notice_type": "can-standard"
+  },
+  {
+   "id": "TED-840372-2026",
+   "source": "TED",
+   "country": "DE",
+   "title": "Germany – Canal construction – BLB NRW D/ Düsseldorf(WE2348) D-HHU 20.00 Kanalsanierung/Kanalsanierungsarbeiten 065-26-00307",
+   "buyer": "Bau- und Liegenschaftsbetrieb NRW Düsseldorf",
+   "published": "2026-12-03",
+   "deadline": "",
+   "cpv": [
+    "45247110"
+   ],
+   "link": "https://ted.europa.eu/en/notice/-/detail/840372-2026",
+   "match": [
+    "vnútorná inšpekcia/kanalizácia: „TV-Inspektion“"
+   ],
+   "notice_type": "can-standard"
+  },
+  {
+   "id": "TED-839886-2026",
+   "source": "TED",
+   "country": "DK",
+   "title": "Denmark – Civil engineering consultancy services – Udbud af rådgivningsydelser til separatkloakering af Frøslevkvarteret i Padborg",
+   "buyer": "Arwos Spildevand A/S",
+   "published": "2026-12-03",
+   "deadline": "2027-01-12",
+   "cpv": [
+    "71311000",
+    "71322200",
+    "71520000",
+    "71540000"
+   ],
+   "link": "https://ted.europa.eu/en/notice/-/detail/839886-2026",
+   "match": [
+    "vnútorná inšpekcia/kanalizácia: „TV-inspektion“"
+   ],
+   "notice_type": "cn-standard"
+  },
+  {
+   "id": "PL-2026/BZP00574438",
+   "source": "BZP",
+   "country": "PL",
+   "title": "Wykonanie przeglądów kominiarskich oraz audytów energetycznych budynków mieszkalnych jednorodzinnych z terenu Gminy Potworów, realizowanych w ramach projektu partnerskiego: ,,Mazowsze bez smogu”.",
+   "buyer": "Gmina Potworów (Potworów)",
+   "published": "2026-12-02",
+   "deadline": "2026-12-10",
+   "cpv": [
+    "71314000",
+    "71314300",
+    "71356100",
+    "90915000"
+   ],
+   "link": "https://ezamowienia.gov.pl/mo-client-board/bzp/notice-details/id/08df5084-8144-d1fa-3e04-1e00012dd1ea",
+   "match": [
+    "vnútorná inšpekcia/kanalizácia: „przeglądów komin“"
+   ]
+  },
+  {
+   "id": "TED-841724-2026",
+   "source": "TED",
+   "country": "PL",
+   "title": "Poland – Non-piloted aircraft – Zakup i dostawa BSP wielowirnikowiec wraz z wyposażeniem dla Centrum Informacji Geoprzestrzennej i Środowiskowej Uniwersytetu Rolniczego im. Hugona Kołłątaja w Krakowie",
+   "buyer": "Uniwersytet Rolniczy im. Hugona Kołłątaja w Krakowie",
+   "published": "2026-12-03",
+   "deadline": "",
+   "cpv": [
+    "34711200",
+    "38115000",
+    "38520000"
+   ],
+   "link": "https://ted.europa.eu/en/notice/-/detail/841724-2026",
+   "match": [
+    "dron: „Bezzałogow“"
+   ],
+   "notice_type": "can-standard"
+  },
+  {
+   "id": "TED-839689-2026",
+   "source": "TED",
+   "country": "PL",
+   "title": "Poland – Electronic warfare systems and counter measures – Dostawa stacjonarnego urządzenia do detekcji i neutralizacji bezzałogowych statków powietrznych",
+   "buyer": "Komenda Stołeczna Policji",
+   "published": "2026-12-03",
+   "deadline": "2027-01-04",
+   "cpv": [
+    "35721000",
+    "35730000"
+   ],
+   "link": "https://ted.europa.eu/en/notice/-/detail/839689-2026",
+   "match": [
+    "dron: „bezzałogow“"
+   ],
+   "notice_type": "cn-standard"
+  },
+  {
+   "id": "TED-839982-2026",
+   "source": "TED",
+   "country": "SE",
+   "title": "Sweden – Medical equipments – Lungventilator",
+   "buyer": "Region Uppsala",
+   "published": "2026-12-03",
+   "deadline": "2027-01-14",
+   "cpv": [
+    "33100000"
+   ],
+   "link": "https://ted.europa.eu/en/notice/-/detail/839982-2026",
+   "match": [
+    "TED fulltext (výraz v texte oznámenia)"
+   ],
+   "notice_type": "cn-standard"
+  },
+  {
+   "id": "TED-840687-2026",
+   "source": "TED",
+   "country": "SK",
+   "title": "Slovakia – Computer equipment and supplies – DNS 2/2026 „Nákup výpočtovej techniky a príslušenstva pre UKF v Nitre“",
+   "buyer": "Univerzita Konštantína Filozofa v Nitre",
+   "published": "2026-12-03",
+   "deadline": "",
+   "cpv": [
+    "30121100",
+    "30200000",
+    "31640000",
+    "32200000",
+    "32250000",
+    "32400000",
+    "48800000"
+   ],
+   "link": "https://ted.europa.eu/en/notice/-/detail/840687-2026",
+   "match": [
+    "TED fulltext (výraz v texte oznámenia)"
+   ],
+   "notice_type": "can-standard"
+  }
+ ]
+}
