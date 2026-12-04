@@ -1,0 +1,340 @@
+{
+ "run_at": "2026-12-04T05:45:52+00:00",
+ "date": "2026-12-04",
+ "window_from": "2026-11-30",
+ "first_run": false,
+ "sources": {
+  "TED": {
+   "status": "ok",
+   "matches": 52,
+   "read": null,
+   "seconds": 16
+  },
+  "DE oeffentlichevergabe.de": {
+   "status": "ok",
+   "matches": 1,
+   "read": 3500,
+   "seconds": 17
+  },
+  "PL BZP": {
+   "status": "ok",
+   "matches": 5,
+   "read": 4587,
+   "seconds": 134
+  },
+  "CH simap": {
+   "status": "ok",
+   "matches": 1,
+   "read": 16,
+   "seconds": 30
+  },
+  "SK ÚVO vestník": {
+   "status": "ok",
+   "matches": 0,
+   "read": 0,
+   "seconds": 1
+  },
+  "SK UVOstat": {
+   "status": "vypnuté (chýba API kľúč)"
+  },
+  "NO Doffin": {
+   "status": "vypnuté (chýba API kľúč)"
+  }
+ },
+ "new_count": 14,
+ "new": [
+  {
+   "id": "TED-846094-2026",
+   "source": "TED",
+   "country": "CH",
+   "title": "Switzerland – Engineering-related scientific and technical services – ALS (Airborne Laser Scanning) und Luftbildaufnahmen 2027-2030",
+   "buyer": "Swissgrid AG",
+   "published": "2026-12-04",
+   "deadline": "",
+   "cpv": [
+    "71350000",
+    "71354000",
+    "71354100",
+    "71354200"
+   ],
+   "link": "https://ted.europa.eu/en/notice/-/detail/846094-2026",
+   "match": [
+    "mapovanie: „LiDAR“",
+    "CPV 71354200 – letecké mapovanie"
+   ],
+   "notice_type": "can-standard"
+  },
+  {
+   "id": "TED-842935-2026",
+   "source": "TED",
+   "country": "CZ",
+   "title": "Czechia – Aerial mapping services – Uzavření rámcové dohody na poskytování služeb v souvislosti s pořízením leteckých měřických snímků ČR v letech 2027 a 2028",
+   "buyer": "ČR – Český úřad zeměměřický a katastrální",
+   "published": "2026-12-04",
+   "deadline": "2027-01-04",
+   "cpv": [
+    "71354200"
+   ],
+   "link": "https://ted.europa.eu/en/notice/-/detail/842935-2026",
+   "match": [
+    "mapovanie: „fotogram“",
+    "CPV 71354200 – letecké mapovanie",
+    "CPV 71354200 – letecké mapovanie"
+   ],
+   "notice_type": "cn-standard"
+  },
+  {
+   "id": "TED-843901-2026",
+   "source": "TED",
+   "country": "DE",
+   "title": "Germany – Map-making services – Bereitstellung von 360-Grad Straßenpanoramabildern inkl. eines webbasierten Präsentationssystems",
+   "buyer": "Rhein-Sieg-Kreis",
+   "published": "2026-12-04",
+   "deadline": "",
+   "cpv": [
+    "71250000",
+    "71354000",
+    "71631480",
+    "72319000"
+   ],
+   "link": "https://ted.europa.eu/en/notice/-/detail/843901-2026",
+   "match": [
+    "vnútorná inšpekcia/kanalizácia: „Befahrung“",
+    "mapovanie: „LIDAR“"
+   ],
+   "notice_type": "can-standard"
+  },
+  {
+   "id": "TED-846360-2026",
+   "source": "TED",
+   "country": "NO",
+   "title": "Norway – Energy-management services – Avinor AS - T-193041 - Management and procurement of electricity.",
+   "buyer": "AVINOR AS",
+   "published": "2026-12-04",
+   "deadline": "",
+   "cpv": [
+    "09300000",
+    "09310000",
+    "71314000",
+    "71314200"
+   ],
+   "link": "https://ted.europa.eu/en/notice/-/detail/846360-2026",
+   "match": [
+    "TED fulltext (výraz v texte oznámenia)"
+   ],
+   "notice_type": "can-standard"
+  },
+  {
+   "id": "TED-844755-2026",
+   "source": "TED",
+   "country": "NO",
+   "title": "Norway – Storage tanks – 26270 Fuel tank containers",
+   "buyer": "Innkjøpskontoret AS; Norsk Polarinstitutt",
+   "published": "2026-12-04",
+   "deadline": "2027-01-18",
+   "cpv": [
+    "44600000",
+    "44610000",
+    "44611000",
+    "44611400"
+   ],
+   "link": "https://ted.europa.eu/en/notice/-/detail/844755-2026",
+   "match": [
+    "dron: „Dron“"
+   ],
+   "notice_type": "cn-standard"
+  },
+  {
+   "id": "TED-843091-2026",
+   "source": "TED",
+   "country": "NO",
+   "title": "Norway – Energy-management services – Avinor AS - T-193041 - Electricity management and procurement of electricity.",
+   "buyer": "AVINOR AS",
+   "published": "2026-12-04",
+   "deadline": "2027-01-04",
+   "cpv": [
+    "09300000",
+    "09310000",
+    "71314000",
+    "71314200"
+   ],
+   "link": "https://ted.europa.eu/en/notice/-/detail/843091-2026",
+   "match": [
+    "TED fulltext (výraz v texte oznámenia)"
+   ],
+   "notice_type": "cn-standard"
+  },
+  {
+   "id": "PL-2026/BZP00574897",
+   "source": "BZP",
+   "country": "PL",
+   "title": "Dostawa robota humanoidalnego z otwartym układem sterowania wraz z układem pozycjonowania LIDAR i dostawa układu pomiarowego do pozycjonowania w ramach projektu „IDM” dla ZUT w Szczecinie",
+   "buyer": "ZACHODNIOPOMORSKI UNIWERSYTET TECHNOLOGICZNY W SZCZECINIE (Szczecin)",
+   "published": "2026-12-03",
+   "deadline": "2026-12-14",
+   "cpv": [
+    "38300000",
+    "38520000",
+    "42997300"
+   ],
+   "link": "https://ezamowienia.gov.pl/mo-client-board/bzp/notice-details/id/08df5112-d37c-7949-70de-230001fc213b",
+   "match": [
+    "mapovanie: „LIDAR“"
+   ]
+  },
+  {
+   "id": "PL-2026/BZP00577450",
+   "source": "BZP",
+   "country": "PL",
+   "title": "„Doposażenie pracowni w specjalistyczny sprzęt i oprogramowanie” w ramach projektu pn.: „Innowacyjna przestrzeń edukacyjna”.",
+   "buyer": "ZESPÓŁ SZKÓŁ GEODEZYJNO-TECHNICZNYCH IM. SYBIRAKÓW (Łódź)",
+   "published": "2026-12-03",
+   "deadline": "2026-12-11",
+   "cpv": [
+    "34152000",
+    "34711200",
+    "38112100",
+    "38221000",
+    "38295000",
+    "38410000",
+    "48900000"
+   ],
+   "link": "https://ezamowienia.gov.pl/mo-client-board/bzp/notice-details/id/08df5183-bc86-7352-70de-230001fc2e00",
+   "match": [
+    "dron v texte oznámenia: „Dron“"
+   ]
+  },
+  {
+   "id": "TED-845268-2026",
+   "source": "TED",
+   "country": "PL",
+   "title": "Poland – Generator units – Dostawa agregatów prądotwórczych w ramach projektu grantowego pn. „Development and maintenance of rescEU shelter capacities in Poland”, z podziałem na czternaście Części",
+   "buyer": "Rządowa Agencja Rezerw Strategicznych",
+   "published": "2026-12-04",
+   "deadline": "2026-12-10",
+   "cpv": [
+    "31122000"
+   ],
+   "link": "https://ted.europa.eu/en/notice/-/detail/845268-2026",
+   "match": [
+    "TED fulltext (výraz v texte oznámenia)"
+   ],
+   "notice_type": "cn-standard"
+  },
+  {
+   "id": "TED-844828-2026",
+   "source": "TED",
+   "country": "PL",
+   "title": "Poland – Vocational training services – Zorganizowanie i przeprowadzenie szkolenia zawodowego „Operator statków powietrznych STS-01 VLOS oraz STS-02 BVLOS z elementami foto-video” dla 6 uczestników projektu „Kompas Kariery”",
+   "buyer": "Lubelska Wojewódzka Komenda Ochotniczych Hufców Pracy",
+   "published": "2026-12-04",
+   "deadline": "",
+   "cpv": [
+    "80500000",
+    "80510000",
+    "80530000"
+   ],
+   "link": "https://ted.europa.eu/en/notice/-/detail/844828-2026",
+   "match": [
+    "dron: „dron“"
+   ],
+   "notice_type": "can-standard"
+  },
+  {
+   "id": "TED-844604-2026",
+   "source": "TED",
+   "country": "PL",
+   "title": "Poland – Construction work – „Zabezpieczenie nawigacyjne dla nowego toru podejściowego do Świnoujścia” realizowanego w ramach inwestycji pn. „Przeprowadzenie prac dla umożliwienia transportu wodnego do Portu Zewnętrznego w Świnoujściu”",
+   "buyer": "Dyrektor Urzędu Morskiego w Szczecinie",
+   "published": "2026-12-04",
+   "deadline": "2026-12-22",
+   "cpv": [
+    "45000000",
+    "45200000",
+    "45210000",
+    "45213000",
+    "45240000",
+    "45241000",
+    "45300000",
+    "45310000"
+   ],
+   "link": "https://ted.europa.eu/en/notice/-/detail/844604-2026",
+   "match": [
+    "TED fulltext (výraz v texte oznámenia)"
+   ],
+   "notice_type": "cn-standard"
+  },
+  {
+   "id": "TED-843502-2026",
+   "source": "TED",
+   "country": "PL",
+   "title": "Poland – Construction management services – Pełnienie funkcji Inżyniera dla zadania pod nazwą „Zabezpieczenie nawigacyjne dla nowego toru podejściowego do Świnoujścia realizowanego w ramach inwestycji: „Przeprowadzenie prac dla umożliwienia transportu wodnego do Portu Zewnętrznego w Świnoujściu.”",
+   "buyer": "Dyrektor Urzędu Morskiego w Szczecinie",
+   "published": "2026-12-04",
+   "deadline": "2026-12-22",
+   "cpv": [
+    "71244000",
+    "71247000",
+    "71248000",
+    "71311000",
+    "71311100",
+    "71317000",
+    "71520000",
+    "71540000"
+   ],
+   "link": "https://ted.europa.eu/en/notice/-/detail/843502-2026",
+   "match": [
+    "TED fulltext (výraz v texte oznámenia)"
+   ],
+   "notice_type": "cn-standard"
+  },
+  {
+   "id": "TED-844422-2026",
+   "source": "TED",
+   "country": "SE",
+   "title": "Sweden – Architectural, construction, engineering and inspection services – Konkurrensutsättning av DIS Tekniska Konsulter 49848, Fastighetsutvecklare",
+   "buyer": "Botkyrka kommun",
+   "published": "2026-12-04",
+   "deadline": "",
+   "cpv": [
+    "71000000",
+    "71200000",
+    "71210000",
+    "71220000",
+    "71221000",
+    "71222000",
+    "71223000",
+    "71230000"
+   ],
+   "link": "https://ted.europa.eu/en/notice/-/detail/844422-2026",
+   "match": [
+    "vnútorná inšpekcia/kanalizácia: „inšpekčné služb“"
+   ],
+   "notice_type": "can-standard"
+  },
+  {
+   "id": "TED-843994-2026",
+   "source": "TED",
+   "country": "SE",
+   "title": "Sweden – Architectural, construction, engineering and inspection services – Konkurrensutsättning av DIS Tekniska Konsulter 49848, Mättekniker BoBy",
+   "buyer": "Botkyrka kommun",
+   "published": "2026-12-04",
+   "deadline": "",
+   "cpv": [
+    "71000000",
+    "71200000",
+    "71210000",
+    "71220000",
+    "71221000",
+    "71222000",
+    "71223000",
+    "71230000"
+   ],
+   "link": "https://ted.europa.eu/en/notice/-/detail/843994-2026",
+   "match": [
+    "vnútorná inšpekcia/kanalizácia: „inšpekčné služb“"
+   ],
+   "notice_type": "can-standard"
+  }
+ ]
+}
