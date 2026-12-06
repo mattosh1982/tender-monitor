@@ -1,38 +1,38 @@
 {
- "run_at": "2026-12-05T14:08:01+00:00",
- "date": "2026-12-05",
- "window_from": "2026-12-01",
+ "run_at": "2026-12-06T14:17:50+00:00",
+ "date": "2026-12-06",
+ "window_from": "2026-12-02",
  "first_run": false,
  "sources": {
   "TED": {
    "status": "ok",
-   "matches": 42,
+   "matches": 32,
    "read": null,
-   "seconds": 9
+   "seconds": 15
   },
   "DE oeffentlichevergabe.de": {
    "status": "ok",
    "matches": 0,
-   "read": 4647,
-   "seconds": 15
+   "read": 4093,
+   "seconds": 16
   },
   "PL BZP": {
    "status": "ok",
-   "matches": 8,
-   "read": 4459,
-   "seconds": 135
+   "matches": 6,
+   "read": 3178,
+   "seconds": 103
   },
   "CH simap": {
    "status": "ok",
    "matches": 1,
-   "read": 17,
-   "seconds": 331
+   "read": 13,
+   "seconds": 303
   },
   "SK ÚVO vestník": {
    "status": "ok",
    "matches": 0,
    "read": 66,
-   "seconds": 54
+   "seconds": 58
   },
   "SK UVOstat": {
    "status": "vypnuté (chýba API kľúč)"
@@ -41,61 +41,6 @@
    "status": "vypnuté (chýba API kľúč)"
   }
  },
- "new_count": 3,
- "new": [
-  {
-   "id": "PL-2026/BZP00578283",
-   "source": "BZP",
-   "country": "PL",
-   "title": "Dostawa pomocy dydaktycznych do Szkoły Podstawowej w Janowicach w ramach projektu pn. „Każdy uczeń ma szansę”",
-   "buyer": "Gmina Bestwina (Bestwina)",
-   "published": "2026-12-04",
-   "deadline": "2026-12-14",
-   "cpv": [
-    "34711200",
-    "39100000",
-    "39162100",
-    "39162110"
-   ],
-   "link": "https://ezamowienia.gov.pl/mo-client-board/bzp/notice-details/id/08df51ed-0ae8-50ad-70de-230001fc34dc",
-   "match": [
-    "dron v texte oznámenia: „dron“"
-   ]
-  },
-  {
-   "id": "PL-2026/BZP00578601",
-   "source": "BZP",
-   "country": "PL",
-   "title": "Zakup drona, stacji dokującej oraz czujnika detekcji metanu",
-   "buyer": "POLITECHNIKA CZĘSTOCHOWSKA (Częstochowa)",
-   "published": "2026-12-04",
-   "deadline": "2026-12-14",
-   "cpv": [
-    "34711200"
-   ],
-   "link": "https://ezamowienia.gov.pl/mo-client-board/bzp/notice-details/id/08df51f5-727b-1dfc-70de-230001fc365f",
-   "match": [
-    "dron: „dron“"
-   ]
-  },
-  {
-   "id": "PL-2026/BZP00579863",
-   "source": "BZP",
-   "country": "PL",
-   "title": "Dostawa zestawu do fotogrametrii 3D na potrzeby Wojewódzkiego Biura Geodezji i Urządzania Terenów Rolnych w Lublinie",
-   "buyer": "WOJEWÓDZKIE BIURO GEODEZJI I URZĄDZANIA TERENÓW ROLNYCH W LUBLINIE (Lublin)",
-   "published": "2026-12-04",
-   "deadline": "2026-12-14",
-   "cpv": [
-    "30124500",
-    "38520000",
-    "38651000",
-    "48000000"
-   ],
-   "link": "https://ezamowienia.gov.pl/mo-client-board/bzp/notice-details/id/08df5217-af60-9e67-70de-230001fc3d63",
-   "match": [
-    "mapovanie: „fotogram“"
-   ]
-  }
- ]
+ "new_count": 0,
+ "new": []
 }
