@@ -1,0 +1,228 @@
+{
+ "run_at": "2026-12-07T16:48:07+00:00",
+ "date": "2026-12-07",
+ "window_from": "2026-12-03",
+ "first_run": false,
+ "sources": {
+  "TED": {
+   "status": "ok",
+   "matches": 28,
+   "read": null,
+   "seconds": 9
+  },
+  "DE oeffentlichevergabe.de": {
+   "status": "chyba",
+   "error": "oeffentlichevergabe.de HTTP 0 pre 2026-12-06"
+  },
+  "PL BZP": {
+   "status": "ok",
+   "matches": 6,
+   "read": 2734,
+   "seconds": 88
+  },
+  "CH simap": {
+   "status": "ok",
+   "matches": 1,
+   "read": 10,
+   "seconds": 34
+  },
+  "SK ÚVO vestník": {
+   "status": "ok",
+   "matches": 0,
+   "read": 64,
+   "seconds": 27
+  },
+  "SK UVOstat": {
+   "status": "vypnuté (chýba API kľúč)"
+  },
+  "NO Doffin": {
+   "status": "vypnuté (chýba API kľúč)"
+  }
+ },
+ "new_count": 9,
+ "new": [
+  {
+   "id": "TED-846970-2026",
+   "source": "TED",
+   "country": "CZ",
+   "title": "Czechia – Sewer survey services – Čištění potrubí a monitoring s vyhodnocením",
+   "buyer": "Ředitelství silnic a dálnic s. p.",
+   "published": "2026-12-07",
+   "deadline": "",
+   "cpv": [
+    "90000000",
+    "90491000"
+   ],
+   "link": "https://ted.europa.eu/en/notice/-/detail/846970-2026",
+   "match": [
+    "vnútorná inšpekcia/kanalizácia: „monitoring potrub“",
+    "CPV 90491000 – kontrola kanalizácie (sewer inspection)",
+    "CPV 90491000 – kontrola kanalizácie (sewer inspection)"
+   ],
+   "notice_type": "can-standard"
+  },
+  {
+   "id": "TED-848738-2026",
+   "source": "TED",
+   "country": "DE",
+   "title": "Germany – Unmanned underwater vehicles – Reparatur SeaCat (Autonomes Unterwasser Fahrzeug)",
+   "buyer": "Deutsches Zentrum für Luft- und Raumfahrt e.V. (DLR)",
+   "published": "2026-12-07",
+   "deadline": "",
+   "cpv": [
+    "35512400"
+   ],
+   "link": "https://ted.europa.eu/en/notice/-/detail/848738-2026",
+   "match": [
+    "dron: „Bezzałogow“"
+   ],
+   "notice_type": "can-standard"
+  },
+  {
+   "id": "TED-848343-2026",
+   "source": "TED",
+   "country": "DE",
+   "title": "Germany – General construction work for pipelines – Stadtwerke Barsinghausen: Neubau des Wasserwerks Eckerde - VE 2 Tief- und Rohrleitungsbau (LV05)",
+   "buyer": "Stadtwerke Barsinghausen GmbH",
+   "published": "2026-12-07",
+   "deadline": "2026-12-22",
+   "cpv": [
+    "45221200",
+    "45231100",
+    "45231300",
+    "45232150"
+   ],
+   "link": "https://ted.europa.eu/en/notice/-/detail/848343-2026",
+   "match": [
+    "vnútorná inšpekcia/kanalizácia: „TV-Inspektion“"
+   ],
+   "notice_type": "cn-standard"
+  },
+  {
+   "id": "TED-846805-2026",
+   "source": "TED",
+   "country": "DE",
+   "title": "Germany – Sewer survey and sewage treatment consultancy services – Kanalverfilmung: A6 AK Neunkirchen-AS Rohrbach",
+   "buyer": "Die Autobahn GmbH des Bundes - NL West",
+   "published": "2026-12-07",
+   "deadline": "2027-01-15",
+   "cpv": [
+    "90400000",
+    "90470000",
+    "90490000",
+    "90491000"
+   ],
+   "link": "https://ted.europa.eu/en/notice/-/detail/846805-2026",
+   "match": [
+    "vnútorná inšpekcia/kanalizácia: „Inspekce kanaliz“",
+    "CPV 90491000 – kontrola kanalizácie (sewer inspection)",
+    "CPV 90491000 – kontrola kanalizácie (sewer inspection)"
+   ],
+   "notice_type": "cn-standard"
+  },
+  {
+   "id": "TED-848037-2026",
+   "source": "TED",
+   "country": "PL",
+   "title": "Poland – Non-piloted aircraft – Dostawa bezzałogowych statków powietrznych",
+   "buyer": "Komenda Wojewódzka Policji w Poznaniu",
+   "published": "2026-12-07",
+   "deadline": "",
+   "cpv": [
+    "34711200"
+   ],
+   "link": "https://ted.europa.eu/en/notice/-/detail/848037-2026",
+   "match": [
+    "dron: „bezzałogow“"
+   ],
+   "notice_type": "can-standard"
+  },
+  {
+   "id": "TED-848405-2026",
+   "source": "TED",
+   "country": "PL",
+   "title": "Poland – Forest sectoral planning services – Opracowanie projektów Planów Urządzenia Lasu dla Nadleśnictw Bobolice, Sławno, Świdwin, Świerczyna, operatów siedliskowych dla Nadleśnictw Borne Sulinowo i Czarne Człuchowskie",
+   "buyer": "Skarb Państwa Państwowe Gospodarstwo Leśne Lasy Państwowe Regionalna Dyrekcja Lasów Państwowych w Szczecinku",
+   "published": "2026-12-07",
+   "deadline": "2027-01-05",
+   "cpv": [
+    "71351500",
+    "77231400",
+    "77231900",
+    "90711400"
+   ],
+   "link": "https://ted.europa.eu/en/notice/-/detail/848405-2026",
+   "match": [
+    "TED fulltext (výraz v texte oznámenia)"
+   ],
+   "notice_type": "cn-standard"
+  },
+  {
+   "id": "PL-2026/BZP00581083",
+   "source": "BZP",
+   "country": "PL",
+   "title": "Ubezpieczenie majątku i innych interesów Akademii Łomżyńskiej",
+   "buyer": "Akademia Łomżyńska (Łomża)",
+   "published": "2026-12-07",
+   "deadline": "2026-12-15",
+   "cpv": [
+    "66510000",
+    "66514110",
+    "66515000",
+    "66515100",
+    "66515400",
+    "66516000",
+    "66516100",
+    "66516200"
+   ],
+   "link": "https://ezamowienia.gov.pl/mo-client-board/bzp/notice-details/id/08df544d-107f-92d4-70de-230001fc46d0",
+   "match": [
+    "dron v texte oznámenia: „dron“"
+   ]
+  },
+  {
+   "id": "TED-850230-2026",
+   "source": "TED",
+   "country": "SE",
+   "title": "Sweden – Sewer cleaning services – Ramavtal Spolnings- och slamsugningstjänster",
+   "buyer": "Mörbylånga kommun",
+   "published": "2026-12-07",
+   "deadline": "2027-01-20",
+   "cpv": [
+    "90470000",
+    "90491000",
+    "90513600"
+   ],
+   "link": "https://ted.europa.eu/en/notice/-/detail/850230-2026",
+   "match": [
+    "CPV 90491000 – kontrola kanalizácie (sewer inspection)",
+    "CPV 90491000 – kontrola kanalizácie (sewer inspection)"
+   ],
+   "notice_type": "cn-standard"
+  },
+  {
+   "id": "TED-850444-2026",
+   "source": "TED",
+   "country": "SI",
+   "title": "Slovenia – Insurance services – Zavarovanje premoženja in premoženjskih interesov SEL za obdobje od 1. 7. 2026 do 30. 6. 2029",
+   "buyer": "SAVSKE ELEKTRARNE LJUBLJANA d.o.o.",
+   "published": "2026-12-07",
+   "deadline": "",
+   "cpv": [
+    "66510000",
+    "66512100",
+    "66514110",
+    "66514140",
+    "66514150",
+    "66515000",
+    "66515100",
+    "66515200"
+   ],
+   "link": "https://ted.europa.eu/en/notice/-/detail/850444-2026",
+   "match": [
+    "dron: „dron“"
+   ],
+   "notice_type": "can-modif"
+  }
+ ]
+}
