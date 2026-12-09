@@ -1,0 +1,245 @@
+{
+ "run_at": "2026-12-09T18:51:51+00:00",
+ "date": "2026-12-09",
+ "window_from": "2026-12-05",
+ "first_run": false,
+ "sources": {
+  "TED": {
+   "status": "ok",
+   "matches": 31,
+   "read": null,
+   "seconds": 13
+  },
+  "DE oeffentlichevergabe.de": {
+   "status": "ok",
+   "matches": 0,
+   "read": 1673,
+   "seconds": 15
+  },
+  "PL BZP": {
+   "status": "ok",
+   "matches": 4,
+   "read": 3279,
+   "seconds": 121
+  },
+  "CH simap": {
+   "status": "ok",
+   "matches": 0,
+   "read": 3,
+   "seconds": 303
+  },
+  "SK ÚVO vestník": {
+   "status": "ok",
+   "matches": 0,
+   "read": 75,
+   "seconds": 236
+  },
+  "SK UVOstat": {
+   "status": "vypnuté (chýba API kľúč)"
+  },
+  "NO Doffin": {
+   "status": "vypnuté (chýba API kľúč)"
+  }
+ },
+ "new_count": 10,
+ "new": [
+  {
+   "id": "TED-855946-2026",
+   "source": "TED",
+   "country": "CZ",
+   "title": "Czechia – Sewer survey services – Čištění potrubí a monitoring s vyhodnocením",
+   "buyer": "Ředitelství silnic a dálnic s. p.",
+   "published": "2026-12-09",
+   "deadline": "",
+   "cpv": [
+    "90000000",
+    "90491000"
+   ],
+   "link": "https://ted.europa.eu/en/notice/-/detail/855946-2026",
+   "match": [
+    "vnútorná inšpekcia/kanalizácia: „monitoring potrub“",
+    "CPV 90491000 – kontrola kanalizácie (sewer inspection)",
+    "CPV 90491000 – kontrola kanalizácie (sewer inspection)"
+   ],
+   "notice_type": "can-standard"
+  },
+  {
+   "id": "TED-856679-2026",
+   "source": "TED",
+   "country": "DE",
+   "title": "Germany – Sewer survey services – Flächendeckende Kamera-Inspektion von Zuleitungskanälen und Sinkkastenleitungen in festgelegten Projektgebieten in Frankfurt am Main",
+   "buyer": "68.82",
+   "published": "2026-12-09",
+   "deadline": "",
+   "cpv": [
+    "90491000"
+   ],
+   "link": "https://ted.europa.eu/en/notice/-/detail/856679-2026",
+   "match": [
+    "vnútorná inšpekcia/kanalizácia: „Inspekce kanaliz“",
+    "CPV 90491000 – kontrola kanalizácie (sewer inspection)",
+    "CPV 90491000 – kontrola kanalizácie (sewer inspection)"
+   ],
+   "notice_type": "pin-cfc-standard"
+  },
+  {
+   "id": "TED-854838-2026",
+   "source": "TED",
+   "country": "DE",
+   "title": "Germany – Engineering design services – Planungsleistungen für den grundhaften Ausbau der Karl-Marx-Straße im Ortsteil Lindenberg in der Gemeinde Ahrensfelde",
+   "buyer": "Gemeinde Ahrensfelde",
+   "published": "2026-12-09",
+   "deadline": "",
+   "cpv": [
+    "71320000",
+    "71322000",
+    "71322200",
+    "71322300"
+   ],
+   "link": "https://ted.europa.eu/en/notice/-/detail/854838-2026",
+   "match": [
+    "vnútorná inšpekcia/kanalizácia: „Kanalinspektion“"
+   ],
+   "notice_type": "can-standard"
+  },
+  {
+   "id": "TED-855613-2026",
+   "source": "TED",
+   "country": "DK",
+   "title": "Denmark – Construction work – Vandpartner – E5 Foring (Spildevand)",
+   "buyer": "Aarhus Vand Forsyning A/S",
+   "published": "2026-12-09",
+   "deadline": "2027-01-15",
+   "cpv": [
+    "45000000"
+   ],
+   "link": "https://ted.europa.eu/en/notice/-/detail/855613-2026",
+   "match": [
+    "vnútorná inšpekcia/kanalizácia: „TV-inspektion“"
+   ],
+   "notice_type": "cn-standard"
+  },
+  {
+   "id": "TED-856592-2026",
+   "source": "TED",
+   "country": "NO",
+   "title": "Norway – IT services: consulting, software development, Internet and support – Avinor AS-T-193061-ITNS Security Contract",
+   "buyer": "AVINOR AS",
+   "published": "2026-12-09",
+   "deadline": "",
+   "cpv": [
+    "48000000",
+    "48730000",
+    "48731000",
+    "72000000",
+    "72212730",
+    "72212731"
+   ],
+   "link": "https://ted.europa.eu/en/notice/-/detail/856592-2026",
+   "match": [
+    "TED fulltext (výraz v texte oznámenia)"
+   ],
+   "notice_type": "can-standard"
+  },
+  {
+   "id": "TED-855739-2026",
+   "source": "TED",
+   "country": "NO",
+   "title": "Norway – Restaurant and food-serving services – Overtime Food Pizza",
+   "buyer": "Stiftelsen Tradebroker; Arva AS; Å Energi AS; Vygruppen AS; Tensio AS; Statnett SF; Sporveien AS; Skagerak Energi AS; Posten Bring AS; Lyse AS; Helgeland Kraft AS; Entur AS; Bane NOR SF; Avinor AS",
+   "published": "2026-12-09",
+   "deadline": "",
+   "cpv": [
+    "55300000"
+   ],
+   "link": "https://ted.europa.eu/en/notice/-/detail/855739-2026",
+   "match": [
+    "TED fulltext (výraz v texte oznámenia)"
+   ],
+   "notice_type": "can-standard"
+  },
+  {
+   "id": "TED-854353-2026",
+   "source": "TED",
+   "country": "NO",
+   "title": "Norway – Restaurant and food-serving services – Overtime Food Pizza",
+   "buyer": "Stiftelsen Tradebroker; Arva AS; Å Energi AS; Vygruppen AS; Tensio AS; Statnett SF; Sporveien AS; Skagerak Energi AS; Posten Bring AS; Lyse AS; Helgeland Kraft AS; Entur AS; Bane NOR SF; Avinor AS",
+   "published": "2026-12-09",
+   "deadline": "",
+   "cpv": [
+    "55300000"
+   ],
+   "link": "https://ted.europa.eu/en/notice/-/detail/854353-2026",
+   "match": [
+    "TED fulltext (výraz v texte oznámenia)"
+   ],
+   "notice_type": "can-standard"
+  },
+  {
+   "id": "TED-857117-2026",
+   "source": "TED",
+   "country": "PL",
+   "title": "Poland – Miscellaneous furniture and equipment – Ekspozycja multimedialna na zamku w Uniejowie",
+   "buyer": "Przedsiębiorstwo Gospodarki Komunalnej Termy Uniejów Sp. z o.o. w Uniejowie",
+   "published": "2026-12-09",
+   "deadline": "2027-01-07",
+   "cpv": [
+    "32321200",
+    "32322000",
+    "38652100",
+    "39150000",
+    "39154000",
+    "45212310",
+    "45310000",
+    "45442100"
+   ],
+   "link": "https://ted.europa.eu/en/notice/-/detail/857117-2026",
+   "match": [
+    "TED fulltext (výraz v texte oznámenia)"
+   ],
+   "notice_type": "cn-standard"
+  },
+  {
+   "id": "PL-2026/BZP00588185",
+   "source": "BZP",
+   "country": "PL",
+   "title": "Usługa wykonywania czynności w zakresie monitorowania zgodności z podziałem na zadania",
+   "buyer": "Lotnicza Akademia Wojskowa (Dęblin)",
+   "published": "2026-12-09",
+   "deadline": "2026-12-17",
+   "cpv": [
+    "72224200",
+    "72225000",
+    "79420000"
+   ],
+   "link": "https://ezamowienia.gov.pl/mo-client-board/bzp/notice-details/id/08df55fe-d45f-e895-70de-230001627757",
+   "match": [
+    "dron v texte oznámenia: „Bezzałogow“"
+   ]
+  },
+  {
+   "id": "TED-856289-2026",
+   "source": "TED",
+   "country": "SE",
+   "title": "Sweden – Architectural, construction, engineering and inspection services – Konkurrensutsättning av DIS Tekniska Konsulter 49848, Arkitekt för tidiga skeden - utbildningsfastigheter",
+   "buyer": "Botkyrka kommun",
+   "published": "2026-12-09",
+   "deadline": "",
+   "cpv": [
+    "71000000",
+    "71200000",
+    "71210000",
+    "71220000",
+    "71221000",
+    "71222000",
+    "71223000",
+    "71230000"
+   ],
+   "link": "https://ted.europa.eu/en/notice/-/detail/856289-2026",
+   "match": [
+    "vnútorná inšpekcia/kanalizácia: „inšpekčné služb“"
+   ],
+   "notice_type": "can-standard"
+  }
+ ]
+}
