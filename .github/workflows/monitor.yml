@@ -2,7 +2,8 @@ name: Monitor dronových tendrov
 
 on:
   schedule:
-    - cron: "0 5 * * *"    # denne 05:00 UTC (07:00 SELČ / 06:00 SEČ) – po vydaní vestníka ÚVO (~06:40)
+    - cron: "17 2 * * *"   # denne 02:17 UTC – mimo celej hodiny (GitHub behy o :00 často odkladá);
+                           # v pracovné dni ráno navyše spúšťa beh notifikačná úloha cez workflow_dispatch
   workflow_dispatch: {}      # ručné spustenie tlačidlom "Run workflow"
 
 permissions:

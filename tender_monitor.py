@@ -537,12 +537,25 @@ def main():
     seen = {k: v for k, v in seen.items() if v >= cutoff}
     seen_path.write_text(json.dumps(seen, ensure_ascii=False, indent=0, sort_keys=True))
 
+    # Viac behov v ten istý deň (cron + ručné/notifikačné spustenie): zlúčiť s už uloženým digestom,
+    # aby sa nálezy skoršieho behu neprepísali.
+    digest_path = DATA / "digest" / f"{TODAY}.json"
+    if digest_path.exists():
+        try:
+            prev = json.loads(digest_path.read_text(encoding="utf-8"))
+            ids = {f["id"] for f in new}
+            new = [f for f in prev.get("new", []) if f["id"] not in ids] + new
+            new.sort(key=lambda x: (x["country"], x["published"]))
+            first_run = first_run or prev.get("first_run", False)
+        except Exception as e:
+            log(f"Predchádzajúci digest sa nedal načítať: {e}")
+
     digest = {"run_at": dt.datetime.now(dt.timezone.utc).isoformat(timespec="seconds"),
               "date": TODAY.isoformat(), "window_from": SINCE.isoformat(), "first_run": first_run,
               "sources": status, "new_count": len(new), "new": new}
     txt = json.dumps(digest, ensure_ascii=False, indent=1)
     (DATA / "latest.json").write_text(txt, encoding="utf-8")
-    (DATA / "digest" / f"{TODAY}.json").write_text(txt, encoding="utf-8")
+    digest_path.write_text(txt, encoding="utf-8")
     if DEBUG:
         (DATA / "debug_samples.json").write_text(json.dumps(SAMPLES, ensure_ascii=False, indent=1), encoding="utf-8")
     log(f"Hotovo: {len(new)} nových, spolu sledovaných {len(seen)}")
