@@ -1,5 +1,5 @@
 {
- "run_at": "2026-12-10T06:53:51+00:00",
+ "run_at": "2026-12-10T17:10:25+00:00",
  "date": "2026-12-10",
  "window_from": "2026-12-06",
  "first_run": false,
@@ -8,31 +8,29 @@
    "status": "ok",
    "matches": 44,
    "read": null,
-   "seconds": 14
+   "seconds": 16
   },
   "DE oeffentlichevergabe.de": {
-   "status": "ok",
-   "matches": 1,
-   "read": 2054,
-   "seconds": 13
+   "status": "chyba",
+   "error": "oeffentlichevergabe.de HTTP 504 pre 2026-12-09"
   },
   "PL BZP": {
    "status": "ok",
-   "matches": 4,
-   "read": 3325,
-   "seconds": 119
+   "matches": 5,
+   "read": 4371,
+   "seconds": 125
   },
   "CH simap": {
    "status": "ok",
    "matches": 0,
    "read": 2,
-   "seconds": 285
+   "seconds": 340
   },
   "SK ÚVO vestník": {
    "status": "ok",
    "matches": 0,
    "read": 72,
-   "seconds": 52
+   "seconds": 60
   },
   "SK UVOstat": {
    "status": "vypnuté (chýba API kľúč)"
@@ -41,7 +39,7 @@
    "status": "vypnuté (chýba API kľúč)"
   }
  },
- "new_count": 14,
+ "new_count": 15,
  "new": [
   {
    "id": "TED-857520-2026",
@@ -211,6 +209,24 @@
     "dron: „Bezzałogow“"
    ],
    "notice_type": "cn-standard"
+  },
+  {
+   "id": "PL-2026/BZP00588703",
+   "source": "BZP",
+   "country": "PL",
+   "title": "Zakup i dostawa wyposażenia pracowni szkolnych w projekcie „Kompleksowy program rozwoju Zespołu Szkół w Połańcu”",
+   "buyer": "ZESPÓŁ SZKÓŁ IM. ODDZIAŁU PARTYZANCKIEGO AK „JĘDRUSIE” W POŁAŃCU (Połaniec)",
+   "published": "2026-12-10",
+   "deadline": "2026-12-18",
+   "cpv": [
+    "34711200",
+    "38410000",
+    "39162100"
+   ],
+   "link": "https://ezamowienia.gov.pl/mo-client-board/bzp/notice-details/id/08df5691-6601-2ee2-2a2b-3b00011e6de3",
+   "match": [
+    "dron v texte oznámenia: „Dron“"
+   ]
   },
   {
    "id": "TED-859311-2026",
