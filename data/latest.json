@@ -1,38 +1,38 @@
 {
- "run_at": "2026-12-09T18:51:51+00:00",
- "date": "2026-12-09",
- "window_from": "2026-12-05",
+ "run_at": "2026-12-10T06:53:51+00:00",
+ "date": "2026-12-10",
+ "window_from": "2026-12-06",
  "first_run": false,
  "sources": {
   "TED": {
    "status": "ok",
-   "matches": 31,
+   "matches": 44,
    "read": null,
-   "seconds": 13
+   "seconds": 14
   },
   "DE oeffentlichevergabe.de": {
    "status": "ok",
-   "matches": 0,
-   "read": 1673,
-   "seconds": 15
+   "matches": 1,
+   "read": 2054,
+   "seconds": 13
   },
   "PL BZP": {
    "status": "ok",
    "matches": 4,
-   "read": 3279,
-   "seconds": 121
+   "read": 3325,
+   "seconds": 119
   },
   "CH simap": {
    "status": "ok",
    "matches": 0,
-   "read": 3,
-   "seconds": 303
+   "read": 2,
+   "seconds": 285
   },
   "SK ÚVO vestník": {
    "status": "ok",
    "matches": 0,
-   "read": 75,
-   "seconds": 236
+   "read": 72,
+   "seconds": 52
   },
   "SK UVOstat": {
    "status": "vypnuté (chýba API kľúč)"
@@ -41,203 +41,285 @@
    "status": "vypnuté (chýba API kľúč)"
   }
  },
- "new_count": 10,
+ "new_count": 14,
  "new": [
   {
-   "id": "TED-855946-2026",
+   "id": "TED-857520-2026",
    "source": "TED",
    "country": "CZ",
-   "title": "Czechia – Sewer survey services – Čištění potrubí a monitoring s vyhodnocením",
-   "buyer": "Ředitelství silnic a dálnic s. p.",
-   "published": "2026-12-09",
+   "title": "Czechia – Non-piloted aircraft – Pořízení bezpilotních leteckých systémů a souvisejícího vybavení",
+   "buyer": "Česká zemědělská univerzita v Praze",
+   "published": "2026-12-10",
    "deadline": "",
    "cpv": [
-    "90000000",
-    "90491000"
+    "34711200",
+    "38120000",
+    "38121000"
    ],
-   "link": "https://ted.europa.eu/en/notice/-/detail/855946-2026",
+   "link": "https://ted.europa.eu/en/notice/-/detail/857520-2026",
    "match": [
-    "vnútorná inšpekcia/kanalizácia: „monitoring potrub“",
-    "CPV 90491000 – kontrola kanalizácie (sewer inspection)",
-    "CPV 90491000 – kontrola kanalizácie (sewer inspection)"
+    "dron: „dron“",
+    "mapovanie: „fotogram“"
    ],
    "notice_type": "can-standard"
   },
   {
-   "id": "TED-856679-2026",
-   "source": "TED",
+   "id": "DE-ecf82e40-ddf9-4fbc-9fc7-4ebd5513dcf5",
+   "source": "oeffentlichevergabe.de",
    "country": "DE",
-   "title": "Germany – Sewer survey services – Flächendeckende Kamera-Inspektion von Zuleitungskanälen und Sinkkastenleitungen in festgelegten Projektgebieten in Frankfurt am Main",
-   "buyer": "68.82",
+   "title": "NT-Studie: Counter- Unmanned Aircraft Systems mit Hubschraubern der Bundeswehr (VA977)",
+   "buyer": "(Berlin)",
    "published": "2026-12-09",
    "deadline": "",
    "cpv": [
-    "90491000"
+    "73000000"
    ],
-   "link": "https://ted.europa.eu/en/notice/-/detail/856679-2026",
+   "link": "https://www.evergabe-online.de/tenderdetails.html?id=913134",
    "match": [
-    "vnútorná inšpekcia/kanalizácia: „Inspekce kanaliz“",
-    "CPV 90491000 – kontrola kanalizácie (sewer inspection)",
-    "CPV 90491000 – kontrola kanalizácie (sewer inspection)"
+    "dron: „UAS“"
    ],
-   "notice_type": "pin-cfc-standard"
+   "description": "In aktuellen Kriegen Dritter werden durch den massenhaften Einsatz vor allem von One Way Effector (OWE) und Unmanned Aicraft Systems (UAS) Luftverteidigungssysteme übersättigt. Deshalb werden auch Hubschrauber zur Abwehr von OWE/UAS eingesetzt. Die Studie soll untersuchen, wie Hubschrauber der Bundeswehr zur Abwehr von UAS eingesetzt und mit geeigneten Wirkmitteln ertüchtigt werden können. Bei dieser Beschreibung handelt es sich um ein Exzerpt aus der Leistungsbeschreibung. Die vollständige Leistungsbeschreibung wird im Rahmen der Angebotsaufforderung an alle Teilnehmer übermittelt, die den Te"
   },
   {
-   "id": "TED-854838-2026",
+   "id": "TED-857280-2026",
    "source": "TED",
    "country": "DE",
-   "title": "Germany – Engineering design services – Planungsleistungen für den grundhaften Ausbau der Karl-Marx-Straße im Ortsteil Lindenberg in der Gemeinde Ahrensfelde",
-   "buyer": "Gemeinde Ahrensfelde",
-   "published": "2026-12-09",
-   "deadline": "",
-   "cpv": [
-    "71320000",
-    "71322000",
-    "71322200",
-    "71322300"
-   ],
-   "link": "https://ted.europa.eu/en/notice/-/detail/854838-2026",
-   "match": [
-    "vnútorná inšpekcia/kanalizácia: „Kanalinspektion“"
-   ],
-   "notice_type": "can-standard"
-  },
-  {
-   "id": "TED-855613-2026",
-   "source": "TED",
-   "country": "DK",
-   "title": "Denmark – Construction work – Vandpartner – E5 Foring (Spildevand)",
-   "buyer": "Aarhus Vand Forsyning A/S",
-   "published": "2026-12-09",
+   "title": "Germany – Pension fund management services – Investment management services for the ECB's pension fund assets",
+   "buyer": "European Central Bank",
+   "published": "2026-12-10",
    "deadline": "2027-01-15",
    "cpv": [
-    "45000000"
+    "66141000"
    ],
-   "link": "https://ted.europa.eu/en/notice/-/detail/855613-2026",
+   "link": "https://ted.europa.eu/en/notice/-/detail/857280-2026",
    "match": [
-    "vnútorná inšpekcia/kanalizácia: „TV-inspektion“"
+    "TED fulltext (výraz v texte oznámenia)"
    ],
    "notice_type": "cn-standard"
   },
   {
-   "id": "TED-856592-2026",
+   "id": "TED-859542-2026",
+   "source": "TED",
+   "country": "DE",
+   "title": "Germany – Sewage services – Kanalnetz Ennepetal und Schmallenberg - Zustandserfassung der Kanalisation im Zuge der SüwVO Abw 2027",
+   "buyer": "Ruhrverband, Abteilung Zentrale Dienste, Einkauf",
+   "published": "2026-12-10",
+   "deadline": "2027-01-15",
+   "cpv": [
+    "90400000"
+   ],
+   "link": "https://ted.europa.eu/en/notice/-/detail/859542-2026",
+   "match": [
+    "TED fulltext (výraz v texte oznámenia)"
+   ],
+   "notice_type": "cn-standard"
+  },
+  {
+   "id": "TED-857401-2026",
+   "source": "TED",
+   "country": "DE",
+   "title": "Germany – Aerial mapping services – Airborne Laserscanbefliegung 2027",
+   "buyer": "Landesamt für Geoinformation und Landentwicklung",
+   "published": "2026-12-10",
+   "deadline": "",
+   "cpv": [
+    "71354200"
+   ],
+   "link": "https://ted.europa.eu/en/notice/-/detail/857401-2026",
+   "match": [
+    "mapovanie: „fotogram“",
+    "CPV 71354200 – letecké mapovanie",
+    "CPV 71354200 – letecké mapovanie",
+    "CPV 71354200 – letecké mapovanie",
+    "CPV 71354200 – letecké mapovanie",
+    "CPV 71354200 – letecké mapovanie"
+   ],
+   "notice_type": "can-standard"
+  },
+  {
+   "id": "TED-858310-2026",
    "source": "TED",
    "country": "NO",
-   "title": "Norway – IT services: consulting, software development, Internet and support – Avinor AS-T-193061-ITNS Security Contract",
+   "title": "Norway – Construction work for airfields, runways and manoeuvring surfaces – Oslo Airport – Framework agreement repairs and maintenance of asphalt – K-193435",
    "buyer": "AVINOR AS",
-   "published": "2026-12-09",
-   "deadline": "",
+   "published": "2026-12-10",
+   "deadline": "2027-01-08",
    "cpv": [
-    "48000000",
-    "48730000",
-    "48731000",
-    "72000000",
-    "72212730",
-    "72212731"
+    "45235000"
    ],
-   "link": "https://ted.europa.eu/en/notice/-/detail/856592-2026",
-   "match": [
-    "TED fulltext (výraz v texte oznámenia)"
-   ],
-   "notice_type": "can-standard"
-  },
-  {
-   "id": "TED-855739-2026",
-   "source": "TED",
-   "country": "NO",
-   "title": "Norway – Restaurant and food-serving services – Overtime Food Pizza",
-   "buyer": "Stiftelsen Tradebroker; Arva AS; Å Energi AS; Vygruppen AS; Tensio AS; Statnett SF; Sporveien AS; Skagerak Energi AS; Posten Bring AS; Lyse AS; Helgeland Kraft AS; Entur AS; Bane NOR SF; Avinor AS",
-   "published": "2026-12-09",
-   "deadline": "",
-   "cpv": [
-    "55300000"
-   ],
-   "link": "https://ted.europa.eu/en/notice/-/detail/855739-2026",
-   "match": [
-    "TED fulltext (výraz v texte oznámenia)"
-   ],
-   "notice_type": "can-standard"
-  },
-  {
-   "id": "TED-854353-2026",
-   "source": "TED",
-   "country": "NO",
-   "title": "Norway – Restaurant and food-serving services – Overtime Food Pizza",
-   "buyer": "Stiftelsen Tradebroker; Arva AS; Å Energi AS; Vygruppen AS; Tensio AS; Statnett SF; Sporveien AS; Skagerak Energi AS; Posten Bring AS; Lyse AS; Helgeland Kraft AS; Entur AS; Bane NOR SF; Avinor AS",
-   "published": "2026-12-09",
-   "deadline": "",
-   "cpv": [
-    "55300000"
-   ],
-   "link": "https://ted.europa.eu/en/notice/-/detail/854353-2026",
-   "match": [
-    "TED fulltext (výraz v texte oznámenia)"
-   ],
-   "notice_type": "can-standard"
-  },
-  {
-   "id": "TED-857117-2026",
-   "source": "TED",
-   "country": "PL",
-   "title": "Poland – Miscellaneous furniture and equipment – Ekspozycja multimedialna na zamku w Uniejowie",
-   "buyer": "Przedsiębiorstwo Gospodarki Komunalnej Termy Uniejów Sp. z o.o. w Uniejowie",
-   "published": "2026-12-09",
-   "deadline": "2027-01-07",
-   "cpv": [
-    "32321200",
-    "32322000",
-    "38652100",
-    "39150000",
-    "39154000",
-    "45212310",
-    "45310000",
-    "45442100"
-   ],
-   "link": "https://ted.europa.eu/en/notice/-/detail/857117-2026",
+   "link": "https://ted.europa.eu/en/notice/-/detail/858310-2026",
    "match": [
     "TED fulltext (výraz v texte oznámenia)"
    ],
    "notice_type": "cn-standard"
   },
   {
-   "id": "PL-2026/BZP00588185",
-   "source": "BZP",
+   "id": "TED-860124-2026",
+   "source": "TED",
    "country": "PL",
-   "title": "Usługa wykonywania czynności w zakresie monitorowania zgodności z podziałem na zadania",
-   "buyer": "Lotnicza Akademia Wojskowa (Dęblin)",
-   "published": "2026-12-09",
-   "deadline": "2026-12-17",
+   "title": "Poland – Harbour construction works – Zaprojektowanie i wykonanie robót budowlanych dotyczących inwestycji pn. „Przylądek Pomerania - Budowa Portu Zewnętrznego w Świnoujściu.\"",
+   "buyer": "Dyrektor Urzędu Morskiego w Szczecinie; Zarząd Morskich Portów Szczecin i Świnoujście Spółka Akcyjna",
+   "published": "2026-12-10",
+   "deadline": "2026-12-30",
    "cpv": [
-    "72224200",
-    "72225000",
-    "79420000"
+    "45241000",
+    "45241500",
+    "45243200",
+    "45244000",
+    "45247100",
+    "71320000",
+    "71322000",
+    "71332000"
    ],
-   "link": "https://ezamowienia.gov.pl/mo-client-board/bzp/notice-details/id/08df55fe-d45f-e895-70de-230001627757",
+   "link": "https://ted.europa.eu/en/notice/-/detail/860124-2026",
    "match": [
-    "dron v texte oznámenia: „Bezzałogow“"
-   ]
+    "TED fulltext (výraz v texte oznámenia)"
+   ],
+   "notice_type": "cn-standard"
   },
   {
-   "id": "TED-856289-2026",
+   "id": "TED-858965-2026",
+   "source": "TED",
+   "country": "PL",
+   "title": "Poland – Information film production – Kompleksowa obsługa i prowadzenie Telewizji Małopolskiej",
+   "buyer": "Województwo Małopolskie",
+   "published": "2026-12-10",
+   "deadline": "2026-12-29",
+   "cpv": [
+    "92111250"
+   ],
+   "link": "https://ted.europa.eu/en/notice/-/detail/858965-2026",
+   "match": [
+    "dron: „dron“"
+   ],
+   "notice_type": "cn-social"
+  },
+  {
+   "id": "TED-858351-2026",
+   "source": "TED",
+   "country": "PL",
+   "title": "Poland – Medical practice services – Usługi z zakresu medycyny pracy II",
+   "buyer": "21 Baza Lotnictwa Taktycznego",
+   "published": "2026-12-10",
+   "deadline": "2026-12-23",
+   "cpv": [
+    "85121000",
+    "85121200"
+   ],
+   "link": "https://ted.europa.eu/en/notice/-/detail/858351-2026",
+   "match": [
+    "dron: „Bezzałogow“"
+   ],
+   "notice_type": "cn-standard"
+  },
+  {
+   "id": "TED-859311-2026",
    "source": "TED",
    "country": "SE",
-   "title": "Sweden – Architectural, construction, engineering and inspection services – Konkurrensutsättning av DIS Tekniska Konsulter 49848, Arkitekt för tidiga skeden - utbildningsfastigheter",
-   "buyer": "Botkyrka kommun",
-   "published": "2026-12-09",
+   "title": "Sweden – IT services: consulting, software development, Internet and support – Webbyråtjänster",
+   "buyer": "Eskilstuna Kommunfastigheter Aktiebolag",
+   "published": "2026-12-10",
    "deadline": "",
    "cpv": [
-    "71000000",
-    "71200000",
-    "71210000",
-    "71220000",
-    "71221000",
-    "71222000",
-    "71223000",
-    "71230000"
+    "72000000",
+    "72200000",
+    "72222300"
    ],
-   "link": "https://ted.europa.eu/en/notice/-/detail/856289-2026",
+   "link": "https://ted.europa.eu/en/notice/-/detail/859311-2026",
    "match": [
-    "vnútorná inšpekcia/kanalizácia: „inšpekčné služb“"
+    "TED fulltext (výraz v texte oznámenia)"
+   ],
+   "notice_type": "can-standard"
+  },
+  {
+   "id": "TED-860747-2026",
+   "source": "TED",
+   "country": "SK",
+   "title": "Slovakia – Computer equipment and supplies – DNS 2/2026 „Nákup výpočtovej techniky a príslušenstva pre UKF v Nitre“",
+   "buyer": "Univerzita Konštantína Filozofa v Nitre",
+   "published": "2026-12-10",
+   "deadline": "",
+   "cpv": [
+    "30121100",
+    "30200000",
+    "31640000",
+    "32200000",
+    "32250000",
+    "32400000",
+    "48800000"
+   ],
+   "link": "https://ted.europa.eu/en/notice/-/detail/860747-2026",
+   "match": [
+    "TED fulltext (výraz v texte oznámenia)"
+   ],
+   "notice_type": "can-standard"
+  },
+  {
+   "id": "TED-858975-2026",
+   "source": "TED",
+   "country": "SK",
+   "title": "Slovakia – Computer equipment and supplies – DNS 2/2026 „Nákup výpočtovej techniky a príslušenstva pre UKF v Nitre“",
+   "buyer": "Univerzita Konštantína Filozofa v Nitre",
+   "published": "2026-12-10",
+   "deadline": "",
+   "cpv": [
+    "30121100",
+    "30200000",
+    "31640000",
+    "32200000",
+    "32250000",
+    "32400000",
+    "48800000"
+   ],
+   "link": "https://ted.europa.eu/en/notice/-/detail/858975-2026",
+   "match": [
+    "TED fulltext (výraz v texte oznámenia)"
+   ],
+   "notice_type": "can-standard"
+  },
+  {
+   "id": "TED-857420-2026",
+   "source": "TED",
+   "country": "SK",
+   "title": "Slovakia – Computer equipment and supplies – DNS 2/2026 „Nákup výpočtovej techniky a príslušenstva pre UKF v Nitre“",
+   "buyer": "Univerzita Konštantína Filozofa v Nitre",
+   "published": "2026-12-10",
+   "deadline": "",
+   "cpv": [
+    "30121100",
+    "30200000",
+    "31640000",
+    "32200000",
+    "32250000",
+    "32400000",
+    "48800000"
+   ],
+   "link": "https://ted.europa.eu/en/notice/-/detail/857420-2026",
+   "match": [
+    "TED fulltext (výraz v texte oznámenia)"
+   ],
+   "notice_type": "can-standard"
+  },
+  {
+   "id": "TED-857252-2026",
+   "source": "TED",
+   "country": "SK",
+   "title": "Slovakia – Computer equipment and supplies – DNS 2/2026 „Nákup výpočtovej techniky a príslušenstva pre UKF v Nitre“",
+   "buyer": "Univerzita Konštantína Filozofa v Nitre",
+   "published": "2026-12-10",
+   "deadline": "",
+   "cpv": [
+    "30121100",
+    "30200000",
+    "31640000",
+    "32200000",
+    "32250000",
+    "32400000",
+    "48800000"
+   ],
+   "link": "https://ted.europa.eu/en/notice/-/detail/857252-2026",
+   "match": [
+    "TED fulltext (výraz v texte oznámenia)"
    ],
    "notice_type": "can-standard"
   }
