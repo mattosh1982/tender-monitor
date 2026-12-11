@@ -1,5 +1,5 @@
 {
- "run_at": "2026-12-11T06:56:29+00:00",
+ "run_at": "2026-12-11T18:29:40+00:00",
  "date": "2026-12-11",
  "window_from": "2026-12-07",
  "first_run": false,
@@ -8,31 +8,31 @@
    "status": "ok",
    "matches": 56,
    "read": null,
-   "seconds": 14
+   "seconds": 20
   },
   "DE oeffentlichevergabe.de": {
    "status": "ok",
    "matches": 1,
    "read": 2173,
-   "seconds": 13
+   "seconds": 14
   },
   "PL BZP": {
    "status": "ok",
-   "matches": 5,
-   "read": 3978,
-   "seconds": 126
+   "matches": 7,
+   "read": 4809,
+   "seconds": 147
   },
   "CH simap": {
    "status": "ok",
    "matches": 1,
    "read": 8,
-   "seconds": 279
+   "seconds": 277
   },
   "SK ÚVO vestník": {
    "status": "ok",
    "matches": 0,
    "read": 65,
-   "seconds": 188
+   "seconds": 57
   },
   "SK UVOstat": {
    "status": "vypnuté (chýba API kľúč)"
@@ -41,7 +41,7 @@
    "status": "vypnuté (chýba API kľúč)"
   }
  },
- "new_count": 12,
+ "new_count": 14,
  "new": [
   {
    "id": "CH-2fdcdb7c-45df-417f-9ef3-415fd595c453",
@@ -252,6 +252,40 @@
     "TED fulltext (výraz v texte oznámenia)"
    ],
    "notice_type": "cn-standard"
+  },
+  {
+   "id": "PL-2026/BZP00592135",
+   "source": "BZP",
+   "country": "PL",
+   "title": "SZP/243-342/2026: Dostawa zestawu do badań VR/AR w ramach projektu pn. „Centrum Technologii Bezpieczeństwa Publicznego” nr FEDS.01.01-IZ.00-0003/24 – 4 zadania.",
+   "buyer": "POLITECHNIKA WROCŁAWSKA (Wrocław)",
+   "published": "2026-12-11",
+   "deadline": "2026-12-21",
+   "cpv": [
+    "32322000",
+    "35512400"
+   ],
+   "link": "https://ezamowienia.gov.pl/mo-client-board/bzp/notice-details/id/08df576a-e971-bc4e-2a2b-3b00011e81ae",
+   "match": [
+    "dron v texte oznámenia: „Bezzałogow“"
+   ]
+  },
+  {
+   "id": "PL-2026/BZP00593829",
+   "source": "BZP",
+   "country": "PL",
+   "title": "Wykonywanie usługi ochrony obiektów i mienia Ośrodka Sportu i Rekreacji w Piotrkowie Trybunalskim przy wykorzystaniu lotów dronów w formie lotów patrolowych i interwencyjnych i ochrony fizycznej.",
+   "buyer": "OŚRODEK SPORTU I REKREACJI W PIOTRKOWIE TRYB. (Piotrków Trybunalski)",
+   "published": "2026-12-11",
+   "deadline": "2026-12-21",
+   "cpv": [
+    "79710000",
+    "79711000"
+   ],
+   "link": "https://ezamowienia.gov.pl/mo-client-board/bzp/notice-details/id/08df5799-78af-9e1e-2a2b-3b00011e8a48",
+   "match": [
+    "dron: „dron“"
+   ]
   },
   {
    "id": "TED-861642-2026",
