@@ -1,0 +1,77 @@
+{
+ "run_at": "2026-12-12T17:10:04+00:00",
+ "date": "2026-12-12",
+ "window_from": "2026-12-08",
+ "first_run": false,
+ "sources": {
+  "TED": {
+   "status": "ok",
+   "matches": 48,
+   "read": null,
+   "seconds": 11
+  },
+  "DE oeffentlichevergabe.de": {
+   "status": "chyba",
+   "error": "oeffentlichevergabe.de HTTP 0 pre 2026-12-11"
+  },
+  "PL BZP": {
+   "status": "ok",
+   "matches": 7,
+   "read": 3762,
+   "seconds": 118
+  },
+  "CH simap": {
+   "status": "ok",
+   "matches": 2,
+   "read": 9,
+   "seconds": 34
+  },
+  "SK ÚVO vestník": {
+   "status": "ok",
+   "matches": 0,
+   "read": 65,
+   "seconds": 56
+  },
+  "SK UVOstat": {
+   "status": "vypnuté (chýba API kľúč)"
+  },
+  "NO Doffin": {
+   "status": "vypnuté (chýba API kľúč)"
+  }
+ },
+ "new_count": 2,
+ "new": [
+  {
+   "id": "CH-bdfdb393-0f6f-45bc-a4c7-72cb74430104",
+   "source": "simap.ch",
+   "country": "CH",
+   "title": "Luftbildbefliegungen Orthofoto Kanton Zürich 2027",
+   "buyer": "Amt für Raumentwicklung",
+   "published": "2026-12-12",
+   "deadline": "",
+   "cpv": [],
+   "link": "https://www.simap.ch/de/project-detail/bdfdb393-0f6f-45bc-a4c7-72cb74430104",
+   "match": [
+    "mapovanie: „Luftbild“"
+   ],
+   "project_number": "44738"
+  },
+  {
+   "id": "PL-2026/BZP00593940",
+   "source": "BZP",
+   "country": "PL",
+   "title": "Sukcesywna dostawa warzyw i owoców dla Bursy Szkolnictwa Ponadpodstawowego nr 1 w Krakowie w 2027 roku (2)",
+   "buyer": "Bursa Szkolnictwa Ponadpodstawowego Nr 1 (Kraków)",
+   "published": "2026-12-11",
+   "deadline": "2026-12-21",
+   "cpv": [
+    "03200000",
+    "15000000"
+   ],
+   "link": "https://ezamowienia.gov.pl/mo-client-board/bzp/notice-details/id/08df57be-682e-d1bb-2a2b-3b00011e8adb",
+   "match": [
+    "dron v texte oznámenia: „BSP“"
+   ]
+  }
+ ]
+}
