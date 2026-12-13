@@ -1,36 +1,38 @@
 {
- "run_at": "2026-12-12T17:10:04+00:00",
- "date": "2026-12-12",
- "window_from": "2026-12-08",
+ "run_at": "2026-12-13T16:18:29+00:00",
+ "date": "2026-12-13",
+ "window_from": "2026-12-09",
  "first_run": false,
  "sources": {
   "TED": {
    "status": "ok",
-   "matches": 48,
+   "matches": 34,
    "read": null,
-   "seconds": 11
+   "seconds": 17
   },
   "DE oeffentlichevergabe.de": {
-   "status": "chyba",
-   "error": "oeffentlichevergabe.de HTTP 0 pre 2026-12-11"
+   "status": "ok",
+   "matches": 2,
+   "read": 2401,
+   "seconds": 14
   },
   "PL BZP": {
    "status": "ok",
-   "matches": 7,
-   "read": 3762,
-   "seconds": 118
+   "matches": 5,
+   "read": 2637,
+   "seconds": 84
   },
   "CH simap": {
    "status": "ok",
    "matches": 2,
    "read": 9,
-   "seconds": 34
+   "seconds": 294
   },
   "SK ÚVO vestník": {
    "status": "ok",
    "matches": 0,
    "read": 65,
-   "seconds": 56
+   "seconds": 143
   },
   "SK UVOstat": {
    "status": "vypnuté (chýba API kľúč)"
@@ -39,39 +41,22 @@
    "status": "vypnuté (chýba API kľúč)"
   }
  },
- "new_count": 2,
+ "new_count": 1,
  "new": [
   {
-   "id": "CH-bdfdb393-0f6f-45bc-a4c7-72cb74430104",
-   "source": "simap.ch",
-   "country": "CH",
-   "title": "Luftbildbefliegungen Orthofoto Kanton Zürich 2027",
-   "buyer": "Amt für Raumentwicklung",
-   "published": "2026-12-12",
-   "deadline": "",
-   "cpv": [],
-   "link": "https://www.simap.ch/de/project-detail/bdfdb393-0f6f-45bc-a4c7-72cb74430104",
-   "match": [
-    "mapovanie: „Luftbild“"
-   ],
-   "project_number": "44738"
-  },
-  {
-   "id": "PL-2026/BZP00593940",
-   "source": "BZP",
-   "country": "PL",
-   "title": "Sukcesywna dostawa warzyw i owoców dla Bursy Szkolnictwa Ponadpodstawowego nr 1 w Krakowie w 2027 roku (2)",
-   "buyer": "Bursa Szkolnictwa Ponadpodstawowego Nr 1 (Kraków)",
+   "id": "DE-7288d2e2-6d9a-4d40-b5ab-3a547db6b8f2",
+   "source": "oeffentlichevergabe.de",
+   "country": "DE",
+   "title": "Planungsleistungen Knotenpunktwegweisungskonzept Radverkehr",
+   "buyer": "(Halberstadt)",
    "published": "2026-12-11",
-   "deadline": "2026-12-21",
-   "cpv": [
-    "03200000",
-    "15000000"
-   ],
-   "link": "https://ezamowienia.gov.pl/mo-client-board/bzp/notice-details/id/08df57be-682e-d1bb-2a2b-3b00011e8adb",
+   "deadline": "2027-01-13",
+   "cpv": [],
+   "link": "https://www.evergabe-online.de/tenderdetails.html?id=913666",
    "match": [
-    "dron v texte oznámenia: „BSP“"
-   ]
+    "vnútorná inšpekcia/kanalizácia: „Befahrung“"
+   ],
+   "description": "Das Konzept zur Knotenpunktwegweisung soll eine flächendeckende und wegweisende Beschilderung mit zusätzlicher Knotenpunktwegweisung für den Radverkehr beinhalten. Dazu ist die Planung eines Radwegweisungsnetzes mit Beschilderungskataster erforderlich. Die folgenden einzelnen Planungsleistungen sind im Rahmen des zu erstellenden Konzeptes zur Knotenpunktwegweisung zu erbringen. - Bestandsaufnahme / Grundlagenermittlung - Zielplanung und Routenplanung - Befahrung und Standortplanung - Beteiligung und Öffentlichkeitsarbeit"
   }
  ]
 }
