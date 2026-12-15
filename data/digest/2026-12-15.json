@@ -1,0 +1,121 @@
+{
+ "run_at": "2026-12-15T06:53:58+00:00",
+ "date": "2026-12-15",
+ "window_from": "2026-12-11",
+ "first_run": false,
+ "sources": {
+  "TED": {
+   "status": "ok",
+   "matches": 26,
+   "read": null,
+   "seconds": 14
+  },
+  "DE oeffentlichevergabe.de": {
+   "status": "ok",
+   "matches": 1,
+   "read": 1605,
+   "seconds": 12
+  },
+  "PL BZP": {
+   "status": "ok",
+   "matches": 3,
+   "read": 1285,
+   "seconds": 47
+  },
+  "CH simap": {
+   "status": "ok",
+   "matches": 2,
+   "read": 17,
+   "seconds": 276
+  },
+  "SK ÚVO vestník": {
+   "status": "ok",
+   "matches": 0,
+   "read": 58,
+   "seconds": 76
+  },
+  "SK UVOstat": {
+   "status": "vypnuté (chýba API kľúč)"
+  },
+  "NO Doffin": {
+   "status": "vypnuté (chýba API kľúč)"
+  }
+ },
+ "new_count": 4,
+ "new": [
+  {
+   "id": "TED-870134-2026",
+   "source": "TED",
+   "country": "DE",
+   "title": "Germany – Engineering design services – Ingenieurleistungen",
+   "buyer": "Stadt Sankt Augustin",
+   "published": "2026-12-15",
+   "deadline": "",
+   "cpv": [
+    "71320000"
+   ],
+   "link": "https://ted.europa.eu/en/notice/-/detail/870134-2026",
+   "match": [
+    "vnútorná inšpekcia/kanalizácia: „TV-Inspektion“"
+   ],
+   "notice_type": "can-standard"
+  },
+  {
+   "id": "TED-869288-2026",
+   "source": "TED",
+   "country": "DE",
+   "title": "Germany – Engineering services – RV Kanalsanierungsplanung 2026-2029, Lose 1-4",
+   "buyer": "Die Autobahn GmbH des Bundes - NL Ost",
+   "published": "2026-12-15",
+   "deadline": "",
+   "cpv": [
+    "71000000",
+    "71300000"
+   ],
+   "link": "https://ted.europa.eu/en/notice/-/detail/869288-2026",
+   "match": [
+    "vnútorná inšpekcia/kanalizácia: „Kanalinspektion“"
+   ],
+   "notice_type": "can-standard"
+  },
+  {
+   "id": "TED-868967-2026",
+   "source": "TED",
+   "country": "DE",
+   "title": "Germany – Sewage services – Optische Kanalinspektion mit vorheriger Reinigung in den Stadtteilen Stubenloh, Röthelheim, Rathenau, Röthelheimgraben und Sebaldus",
+   "buyer": "Stadt Erlangen - EBE",
+   "published": "2026-12-15",
+   "deadline": "2027-02-04",
+   "cpv": [
+    "90400000",
+    "90470000",
+    "90491000"
+   ],
+   "link": "https://ted.europa.eu/en/notice/-/detail/868967-2026",
+   "match": [
+    "vnútorná inšpekcia/kanalizácia: „Kanalinspektion“",
+    "CPV 90491000 – kontrola kanalizácie (sewer inspection)",
+    "CPV 90491000 – kontrola kanalizácie (sewer inspection)"
+   ],
+   "notice_type": "cn-standard"
+  },
+  {
+   "id": "TED-870263-2026",
+   "source": "TED",
+   "country": "PL",
+   "title": "Poland – Medical practice services – Usługi z zakresu medycyny pracy",
+   "buyer": "21 Baza Lotnictwa Taktycznego",
+   "published": "2026-12-15",
+   "deadline": "",
+   "cpv": [
+    "85121000",
+    "85121200"
+   ],
+   "link": "https://ted.europa.eu/en/notice/-/detail/870263-2026",
+   "match": [
+    "dron: „BEZZAŁOGOW“"
+   ],
+   "notice_type": "can-standard"
+  }
+ ]
+}
