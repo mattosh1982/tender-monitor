@@ -1,5 +1,5 @@
 {
- "run_at": "2026-12-15T06:53:58+00:00",
+ "run_at": "2026-12-15T21:53:43+00:00",
  "date": "2026-12-15",
  "window_from": "2026-12-11",
  "first_run": false,
@@ -14,25 +14,25 @@
    "status": "ok",
    "matches": 1,
    "read": 1605,
-   "seconds": 12
+   "seconds": 13
   },
   "PL BZP": {
    "status": "ok",
-   "matches": 3,
-   "read": 1285,
-   "seconds": 47
+   "matches": 4,
+   "read": 2148,
+   "seconds": 67
   },
   "CH simap": {
    "status": "ok",
    "matches": 2,
    "read": 17,
-   "seconds": 276
+   "seconds": 180
   },
   "SK ÚVO vestník": {
    "status": "ok",
    "matches": 0,
    "read": 58,
-   "seconds": 76
+   "seconds": 30
   },
   "SK UVOstat": {
    "status": "vypnuté (chýba API kľúč)"
@@ -41,7 +41,7 @@
    "status": "vypnuté (chýba API kľúč)"
   }
  },
- "new_count": 4,
+ "new_count": 5,
  "new": [
   {
    "id": "TED-870134-2026",
@@ -116,6 +116,22 @@
     "dron: „BEZZAŁOGOW“"
    ],
    "notice_type": "can-standard"
+  },
+  {
+   "id": "PL-2026/BZP00599573",
+   "source": "BZP",
+   "country": "PL",
+   "title": "Usługa wykonania przeglądów serwisowych urządzeń klimatyzacyjnych i wentylacyjnych zainstalowanych w budynkach Narodowego Instytutu Zdrowia Publicznego PZH-PIB",
+   "buyer": "NARODOWY INSTYTUT ZDROWIA PUBLICZNEGO PZH - PAŃSTWOWY INSTYTUT BADAWCZY (Warszawa)",
+   "published": "2026-12-15",
+   "deadline": "2026-12-30",
+   "cpv": [
+    "50730000"
+   ],
+   "link": "https://ezamowienia.gov.pl/mo-client-board/bzp/notice-details/id/08df5ad1-c53f-6840-2a2b-3b0001da6fa7",
+   "match": [
+    "dron v texte oznámenia: „BSL“"
+   ]
   }
  ]
 }
