@@ -1,5 +1,5 @@
 {
- "run_at": "2026-12-16T06:54:02+00:00",
+ "run_at": "2026-12-16T13:43:39+00:00",
  "date": "2026-12-16",
  "window_from": "2026-12-12",
  "first_run": false,
@@ -8,31 +8,31 @@
    "status": "ok",
    "matches": 37,
    "read": null,
-   "seconds": 13
+   "seconds": 16
   },
   "DE oeffentlichevergabe.de": {
    "status": "ok",
    "matches": 0,
    "read": 1271,
-   "seconds": 12
+   "seconds": 15
   },
   "PL BZP": {
    "status": "ok",
-   "matches": 1,
-   "read": 1708,
-   "seconds": 58
+   "matches": 2,
+   "read": 2111,
+   "seconds": 72
   },
   "CH simap": {
    "status": "ok",
    "matches": 1,
    "read": 16,
-   "seconds": 275
+   "seconds": 336
   },
   "SK ÚVO vestník": {
    "status": "ok",
-   "matches": 1,
+   "matches": 0,
    "read": 42,
-   "seconds": 68
+   "seconds": 157
   },
   "SK UVOstat": {
    "status": "vypnuté (chýba API kľúč)"
@@ -41,7 +41,7 @@
    "status": "vypnuté (chýba API kľúč)"
   }
  },
- "new_count": 24,
+ "new_count": 25,
  "new": [
   {
    "id": "TED-872417-2026",
@@ -492,6 +492,22 @@
     "TED fulltext (výraz v texte oznámenia)"
    ],
    "notice_type": "cn-standard"
+  },
+  {
+   "id": "PL-2026/BZP00601394",
+   "source": "BZP",
+   "country": "PL",
+   "title": "Przegląd, konserwacja i naprawa sprzętu gastronomicznego",
+   "buyer": "18 Wojskowy Oddział Gospodarczy (Wejherowo)",
+   "published": "2026-12-16",
+   "deadline": "2026-12-28",
+   "cpv": [
+    "50882000"
+   ],
+   "link": "https://ezamowienia.gov.pl/mo-client-board/bzp/notice-details/id/08df5b6c-92f9-18b5-2a2b-3b0001da7bee",
+   "match": [
+    "dron v texte oznámenia: „Dron“"
+   ]
   },
   {
    "id": "TED-874679-2026",
