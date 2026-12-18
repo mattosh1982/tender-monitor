@@ -1,38 +1,38 @@
 {
- "run_at": "2026-12-17T08:39:49+00:00",
- "date": "2026-12-17",
- "window_from": "2026-12-13",
+ "run_at": "2026-12-18T06:53:55+00:00",
+ "date": "2026-12-18",
+ "window_from": "2026-12-14",
  "first_run": false,
  "sources": {
   "TED": {
    "status": "ok",
-   "matches": 58,
+   "matches": 74,
    "read": null,
-   "seconds": 14
+   "seconds": 15
   },
   "DE oeffentlichevergabe.de": {
    "status": "ok",
    "matches": 0,
-   "read": 2292,
+   "read": 2440,
    "seconds": 14
   },
   "PL BZP": {
    "status": "ok",
-   "matches": 2,
-   "read": 2303,
-   "seconds": 72
+   "matches": 4,
+   "read": 2439,
+   "seconds": 81
   },
   "CH simap": {
    "status": "ok",
    "matches": 0,
-   "read": 15,
-   "seconds": 189
+   "read": 17,
+   "seconds": 246
   },
   "SK ÚVO vestník": {
    "status": "ok",
    "matches": 0,
-   "read": 67,
-   "seconds": 68
+   "read": 70,
+   "seconds": 65
   },
   "SK UVOstat": {
    "status": "vypnuté (chýba API kľúč)"
@@ -41,326 +41,346 @@
    "status": "vypnuté (chýba API kľúč)"
   }
  },
- "new_count": 21,
+ "new_count": 18,
  "new": [
   {
-   "id": "TED-875374-2026",
+   "id": "TED-881387-2026",
    "source": "TED",
-   "country": "CH",
-   "title": "Switzerland – Non-piloted aircraft – Unbemannte luftgestützte Einsatzunterstützung",
-   "buyer": "Kantonspolizei Aargau",
-   "published": "2026-12-17",
+   "country": "AT",
+   "title": "Austria – Non-piloted aircraft – Drohnen bis 25 kg",
+   "buyer": "Land Stmk A 10",
+   "published": "2026-12-18",
    "deadline": "",
    "cpv": [
     "34711200"
    ],
-   "link": "https://ted.europa.eu/en/notice/-/detail/875374-2026",
+   "link": "https://ted.europa.eu/en/notice/-/detail/881387-2026",
    "match": [
-    "dron: „Dron“"
+    "dron: „Drohne“"
    ],
    "notice_type": "can-standard"
   },
   {
-   "id": "TED-876199-2026",
+   "id": "TED-882859-2026",
    "source": "TED",
-   "country": "CZ",
-   "title": "Czechia – Radio remote-control apparatus – Materiál pro UAS",
-   "buyer": "Ministerstvo obrany",
-   "published": "2026-12-17",
+   "country": "AT",
+   "title": "Austria – Engineering services – Abruf aus Rahmenvereinbarung: Leitungsinformationssystem Flüssigkeiten (LISy-F) Dienstleistung Begleitende Kontrolle, Erstellen von Sanierungsplanungen und Einsatzplänen",
+   "buyer": "ASFINAG Service GmbH",
+   "published": "2026-12-18",
    "deadline": "",
    "cpv": [
-    "38821000"
+    "71300000"
    ],
-   "link": "https://ted.europa.eu/en/notice/-/detail/876199-2026",
+   "link": "https://ted.europa.eu/en/notice/-/detail/882859-2026",
    "match": [
-    "dron: „UAS“"
+    "vnútorná inšpekcia/kanalizácia: „Kanalinspektion“"
    ],
    "notice_type": "can-standard"
   },
   {
-   "id": "TED-875890-2026",
+   "id": "TED-881413-2026",
    "source": "TED",
    "country": "CZ",
-   "title": "Czechia – Parts for aircraft – Komponenty pro vývoj UAV",
-   "buyer": "Ministerstvo obrany",
-   "published": "2026-12-17",
-   "deadline": "",
-   "cpv": [
-    "34731000"
-   ],
-   "link": "https://ted.europa.eu/en/notice/-/detail/875890-2026",
-   "match": [
-    "dron: „UAV“"
-   ],
-   "notice_type": "can-standard"
-  },
-  {
-   "id": "TED-876763-2026",
-   "source": "TED",
-   "country": "CZ",
-   "title": "Czechia – Electronic components – Spotřební materiál pro bezpilotní prostředky",
-   "buyer": "Ministerstvo obrany",
-   "published": "2026-12-17",
-   "deadline": "",
-   "cpv": [
-    "31711100"
-   ],
-   "link": "https://ted.europa.eu/en/notice/-/detail/876763-2026",
-   "match": [
-    "dron: „bezpilotn“"
-   ],
-   "notice_type": "can-standard"
-  },
-  {
-   "id": "TED-879342-2026",
-   "source": "TED",
-   "country": "CZ",
-   "title": "Czechia – Refuse collection services – Monitoring, čištění a opravy kanalizací, sběr, analýza a odstranění odpadů",
-   "buyer": "Severočeské doly a.s.; SD - Kolejová doprava, a.s.; Revitrans, a.s.; PRODECO, a.s.",
-   "published": "2026-12-17",
-   "deadline": "",
-   "cpv": [
-    "90500000",
-    "90511000"
-   ],
-   "link": "https://ted.europa.eu/en/notice/-/detail/879342-2026",
-   "match": [
-    "vnútorná inšpekcia/kanalizácia: „pasportizac“"
-   ],
-   "notice_type": "can-standard"
-  },
-  {
-   "id": "TED-878889-2026",
-   "source": "TED",
-   "country": "DE",
-   "title": "Germany – Radio, television, communication, telecommunication and related equipment – Audio media equipment and services",
-   "buyer": "European Central Bank",
-   "published": "2026-12-17",
+   "title": "Czechia – Specialist training services – Školení taktických nástrojů",
+   "buyer": "Ministerstvo vnitra",
+   "published": "2026-12-18",
    "deadline": "2027-01-28",
    "cpv": [
-    "32000000",
-    "32321200"
+    "80340000",
+    "80510000"
    ],
-   "link": "https://ted.europa.eu/en/notice/-/detail/878889-2026",
+   "link": "https://ted.europa.eu/en/notice/-/detail/881413-2026",
    "match": [
-    "TED fulltext (výraz v texte oznámenia)"
+    "dron: „dron“"
    ],
    "notice_type": "cn-standard"
   },
   {
-   "id": "TED-879527-2026",
+   "id": "TED-882356-2026",
    "source": "TED",
    "country": "DE",
-   "title": "Germany – Sewer survey services – Zustandserfassung Kanalnetz Müschede - Reinigung, Inspektion, Lageaufzeichnung und Dokumentation",
-   "buyer": "Stadt Arnsberg",
-   "published": "2026-12-17",
-   "deadline": "2027-01-19",
+   "title": "Germany – Checking and testing apparatus – RPGen (Konfiguration 2) – Real Pulse Generator (Konfiguration 2)",
+   "buyer": "Deutsches Zentrum für Luft- und Raumfahrt e.V. (DLR)",
+   "published": "2026-12-18",
+   "deadline": "2027-01-25",
    "cpv": [
+    "38500000"
+   ],
+   "link": "https://ted.europa.eu/en/notice/-/detail/882356-2026",
+   "match": [
+    "dron: „Drohne“"
+   ],
+   "notice_type": "cn-standard"
+  },
+  {
+   "id": "TED-884672-2026",
+   "source": "TED",
+   "country": "DE",
+   "title": "Germany – Sewage services – Kanalarbeiten 2027",
+   "buyer": "Abwasserverband Mittlere Dill",
+   "published": "2026-12-18",
+   "deadline": "2027-02-02",
+   "cpv": [
+    "90400000",
+    "90470000",
     "90491000"
    ],
-   "link": "https://ted.europa.eu/en/notice/-/detail/879527-2026",
+   "link": "https://ted.europa.eu/en/notice/-/detail/884672-2026",
    "match": [
-    "vnútorná inšpekcia/kanalizácia: „TV-Inspektion“",
+    "vnútorná inšpekcia/kanalizácia: „TV-Untersuchung“",
     "CPV 90491000 – kontrola kanalizácie (sewer inspection)",
     "CPV 90491000 – kontrola kanalizácie (sewer inspection)"
    ],
    "notice_type": "cn-standard"
   },
   {
-   "id": "TED-875681-2026",
+   "id": "TED-883046-2026",
    "source": "TED",
-   "country": "DE",
-   "title": "Germany – Sewer survey services – Flächendeckende Kamera-Inspektion von Zuleitungskanälen und Sinkkastenleitungen in festgelegten Projektgebieten in Frankfurt am Main",
-   "buyer": "68.82",
-   "published": "2026-12-17",
+   "country": "DK",
+   "title": "Denmark – Security, fire-fighting, police and defence equipment – Request for Information - Anskaffelse af ISR og FPV droner i regi af FMI Droneplan",
+   "buyer": "Danish Ministry of Defence Acquisition and Logistics Organisation",
+   "published": "2026-12-18",
    "deadline": "",
    "cpv": [
-    "90491000"
+    "35000000",
+    "35613000"
    ],
-   "link": "https://ted.europa.eu/en/notice/-/detail/875681-2026",
+   "link": "https://ted.europa.eu/en/notice/-/detail/883046-2026",
    "match": [
-    "vnútorná inšpekcia/kanalizácia: „Inspekce kanaliz“",
-    "CPV 90491000 – kontrola kanalizácie (sewer inspection)",
-    "CPV 90491000 – kontrola kanalizácie (sewer inspection)"
-   ],
-   "notice_type": "pin-cfc-standard"
-  },
-  {
-   "id": "TED-875843-2026",
-   "source": "TED",
-   "country": "DE",
-   "title": "Germany – Bathymetric surveys services – GF Lindach-Lauter - Befliegung Grüner Laser",
-   "buyer": "Landesbetrieb Gewässer beim Regierungspräsidium Stuttgart",
-   "published": "2026-12-17",
-   "deadline": "2027-01-19",
-   "cpv": [
-    "71351923",
-    "71354200"
-   ],
-   "link": "https://ted.europa.eu/en/notice/-/detail/875843-2026",
-   "match": [
-    "mapovanie: „Laserscan“",
-    "CPV 71354200 – letecké mapovanie",
-    "CPV 71354200 – letecké mapovanie"
-   ],
-   "notice_type": "cn-standard"
-  },
-  {
-   "id": "TED-880035-2026",
-   "source": "TED",
-   "country": "NO",
-   "title": "Norway – Construction-related services – Framework agreement for the hire of project resources in construction management and control engineer disciplines, as well as project engineers.",
-   "buyer": "Bane NOR SF",
-   "published": "2026-12-17",
-   "deadline": "",
-   "cpv": [
-    "71000000",
-    "71300000",
-    "71310000",
-    "71500000",
-    "71520000",
-    "71530000",
-    "71540000"
-   ],
-   "link": "https://ted.europa.eu/en/notice/-/detail/880035-2026",
-   "match": [
-    "TED fulltext (výraz v texte oznámenia)"
-   ],
-   "notice_type": "can-standard"
-  },
-  {
-   "id": "TED-876557-2026",
-   "source": "TED",
-   "country": "NO",
-   "title": "Norway – Surveillance and security systems and devices – Commitment to automatic avalanche monitoring",
-   "buyer": "Statens vegvesen",
-   "published": "2026-12-17",
-   "deadline": "",
-   "cpv": [
-    "34970000",
-    "34996000",
-    "35100000",
-    "35120000",
-    "35125000",
-    "38115100",
-    "63710000",
-    "63712000"
-   ],
-   "link": "https://ted.europa.eu/en/notice/-/detail/876557-2026",
-   "match": [
-    "TED fulltext (výraz v texte oznámenia)"
+    "dron: „dron“",
+    "CPV 35613000 – bezpilotné lietadlá (UAV)",
+    "CPV 35613000 – bezpilotné lietadlá (UAV)"
    ],
    "notice_type": "pin-only"
   },
   {
-   "id": "TED-875678-2026",
+   "id": "TED-880252-2026",
+   "source": "TED",
+   "country": "DK",
+   "title": "Denmark – Insurance services – Indkøb af forsikringer til Brand & Redning Sønderjylland I/S",
+   "buyer": "Hansson & Partners A/S Forsikringsmæglerselskab",
+   "published": "2026-12-18",
+   "deadline": "",
+   "cpv": [
+    "66000000",
+    "66500000",
+    "66510000",
+    "66512000",
+    "66512100",
+    "66512200",
+    "66513100",
+    "66514110"
+   ],
+   "link": "https://ted.europa.eu/en/notice/-/detail/880252-2026",
+   "match": [
+    "dron: „dron“"
+   ],
+   "notice_type": "can-standard"
+  },
+  {
+   "id": "TED-880502-2026",
+   "source": "TED",
+   "country": "DK",
+   "title": "Denmark – Pipeline-inspection services – Genudbud af planlagte TV- og spuleopgaver 2026",
+   "buyer": "NOVAFOS A/S",
+   "published": "2026-12-18",
+   "deadline": "",
+   "cpv": [
+    "45231300",
+    "45232440",
+    "76472000",
+    "76600000",
+    "90470000",
+    "90491000",
+    "90912000"
+   ],
+   "link": "https://ted.europa.eu/en/notice/-/detail/880502-2026",
+   "match": [
+    "vnútorná inšpekcia/kanalizácia: „Inspekce potrub“",
+    "CPV 90491000 – kontrola kanalizácie (sewer inspection)",
+    "CPV 90491000 – kontrola kanalizácie (sewer inspection)",
+    "CPV 90491000 – kontrola kanalizácie (sewer inspection)",
+    "CPV 90491000 – kontrola kanalizácie (sewer inspection)",
+    "CPV 90491000 – kontrola kanalizácie (sewer inspection)",
+    "CPV 90491000 – kontrola kanalizácie (sewer inspection)",
+    "CPV 90491000 – kontrola kanalizácie (sewer inspection)",
+    "CPV 90491000 – kontrola kanalizácie (sewer inspection)"
+   ],
+   "notice_type": "can-standard"
+  },
+  {
+   "id": "TED-884788-2026",
    "source": "TED",
    "country": "NO",
-   "title": "Norway – Plumbing and sanitary works – Avinor AS - K-192853 - Framework agreements plumbing services - DSL",
-   "buyer": "AVINOR AS",
-   "published": "2026-12-17",
-   "deadline": "2027-01-12",
+   "title": "Norway – Planting and maintenance services of green areas – Care of parks and green areas for Drammen municipality – framework agreement",
+   "buyer": "DRAMMEN KOMMUNE",
+   "published": "2026-12-18",
+   "deadline": "2027-01-27",
    "cpv": [
-    "45330000"
+    "77300000",
+    "77310000",
+    "77312000",
+    "77313000",
+    "77314000",
+    "77314100",
+    "77320000",
+    "77330000"
    ],
-   "link": "https://ted.europa.eu/en/notice/-/detail/875678-2026",
+   "link": "https://ted.europa.eu/en/notice/-/detail/884788-2026",
    "match": [
     "TED fulltext (výraz v texte oznámenia)"
    ],
    "notice_type": "cn-standard"
   },
   {
-   "id": "TED-875002-2026",
+   "id": "TED-882348-2026",
    "source": "TED",
    "country": "NO",
-   "title": "Norway – Construction work – Trondheim Airport T-193208 Framework agreement electrical installation services",
-   "buyer": "AVINOR AS",
-   "published": "2026-12-17",
+   "title": "Norway – Rural areas mapping services – Mapping reference data 2027 - Prior information notice/information on the coming competition.",
+   "buyer": "Miljødirektoratet",
+   "published": "2026-12-18",
    "deadline": "",
    "cpv": [
-    "31000000",
-    "45000000",
-    "45315100"
+    "71222200",
+    "71354000",
+    "71354200",
+    "90710000",
+    "90711500"
    ],
-   "link": "https://ted.europa.eu/en/notice/-/detail/875002-2026",
+   "link": "https://ted.europa.eu/en/notice/-/detail/882348-2026",
    "match": [
-    "TED fulltext (výraz v texte oznámenia)"
+    "CPV 71354200 – letecké mapovanie",
+    "CPV 71354200 – letecké mapovanie"
    ],
-   "notice_type": "can-standard"
+   "notice_type": "pin-only"
   },
   {
-   "id": "TED-876469-2026",
-   "source": "TED",
+   "id": "PL-2026/BZP00604617",
+   "source": "BZP",
    "country": "PL",
-   "title": "Poland – Medical practice services – Usługi z zakresu medycyny pracy II",
-   "buyer": "21 Baza Lotnictwa Taktycznego",
+   "title": "BEZ BARIER DO KARIER – PODNIESIENIE JAKOŚCI I DOSTĘPNOŚCI KSZTAŁCENIA W ZSZ IM. S. PETOFI W OSTRÓDZIE ( Zakup i montaż sprzętu komputerowego i multimedialnego oraz systemu do neurorehabilitacji)",
+   "buyer": "Powiat Ostródzki (Ostróda)",
    "published": "2026-12-17",
-   "deadline": "2026-12-23",
+   "deadline": "2026-12-29",
    "cpv": [
-    "85121000",
-    "85121200"
+    "30200000",
+    "30213100",
+    "30230000",
+    "30231300",
+    "30231320",
+    "30232100",
+    "33155000"
    ],
-   "link": "https://ted.europa.eu/en/notice/-/detail/876469-2026",
+   "link": "https://ezamowienia.gov.pl/mo-client-board/bzp/notice-details/id/08df5c3a-9ef4-9c9f-2a2b-3b0001da8eb7",
+   "match": [
+    "dron v texte oznámenia: „dron“"
+   ]
+  },
+  {
+   "id": "PL-2026/BZP00605041",
+   "source": "BZP",
+   "country": "PL",
+   "title": "Ubezpieczenie pilotów Bezzałogowych Statków Powietrznych Komendy Stołecznej Policji",
+   "buyer": "KOMENDA STOŁECZNA POLICJI (Warszawa)",
+   "published": "2026-12-17",
+   "deadline": "2026-12-29",
+   "cpv": [
+    "66516000"
+   ],
+   "link": "https://ezamowienia.gov.pl/mo-client-board/bzp/notice-details/id/08df5c42-35bc-9fd4-2a2b-3b0001da909d",
    "match": [
     "dron: „Bezzałogow“"
-   ],
-   "notice_type": "cn-standard"
+   ]
   },
   {
-   "id": "TED-875995-2026",
+   "id": "TED-882916-2026",
    "source": "TED",
    "country": "PL",
-   "title": "Poland – Construction management services – Pełnienie funkcji Inżyniera dla zadania pod nazwą „Zabezpieczenie nawigacyjne dla nowego toru podejściowego do Świnoujścia realizowanego w ramach inwestycji: „Przeprowadzenie prac dla umożliwienia transportu wodnego do Portu Zewnętrznego w Świnoujściu.”",
-   "buyer": "Dyrektor Urzędu Morskiego w Szczecinie",
-   "published": "2026-12-17",
-   "deadline": "2026-12-30",
+   "title": "Poland – Insurance services – Ubezpieczenie majątku i innych interesów Miasta Rybnika: Zadanie 1: Ubezpieczenie majątku i odpowiedzialności cywilnej Miasta Rybnika oraz następstw nieszczęśliwych wypadków członków organów wykonawczych jednostek pomocniczych Miasta Zadanie 2: Ubezpieczenie odpowiedzialności cywilnej operatora bezzałogowych statków powietrznych (dronów) Miasta Rybnika",
+   "buyer": "Urząd Miasta Rybnika",
+   "published": "2026-12-18",
+   "deadline": "2027-01-15",
    "cpv": [
-    "71244000",
-    "71247000",
-    "71248000",
-    "71311000",
-    "71311100",
-    "71317000",
-    "71520000",
-    "71540000"
+    "66510000",
+    "66515000",
+    "66515100",
+    "66515400",
+    "66516000",
+    "66516200",
+    "66516400"
    ],
-   "link": "https://ted.europa.eu/en/notice/-/detail/875995-2026",
+   "link": "https://ted.europa.eu/en/notice/-/detail/882916-2026",
    "match": [
-    "TED fulltext (výraz v texte oznámenia)"
+    "dron: „dron“"
    ],
    "notice_type": "cn-standard"
   },
   {
-   "id": "TED-874993-2026",
+   "id": "TED-880665-2026",
    "source": "TED",
    "country": "PL",
-   "title": "Poland – Construction work – „Zabezpieczenie nawigacyjne dla nowego toru podejściowego do Świnoujścia” realizowanego w ramach inwestycji pn. „Przeprowadzenie prac dla umożliwienia transportu wodnego do Portu Zewnętrznego w Świnoujściu”",
-   "buyer": "Dyrektor Urzędu Morskiego w Szczecinie",
-   "published": "2026-12-17",
-   "deadline": "2026-12-30",
+   "title": "Poland – Insurance services – Kompleksowe ubezpieczenie majątku i odpowiedzialności cywilnej Gminy Tarnowskie Góry",
+   "buyer": "Gmina Tarnowskie Góry",
+   "published": "2026-12-18",
+   "deadline": "2027-01-14",
    "cpv": [
-    "45000000",
-    "45200000",
-    "45210000",
-    "45213000",
-    "45240000",
-    "45241000",
-    "45300000",
-    "45310000"
+    "66510000"
    ],
-   "link": "https://ted.europa.eu/en/notice/-/detail/874993-2026",
+   "link": "https://ted.europa.eu/en/notice/-/detail/880665-2026",
    "match": [
-    "TED fulltext (výraz v texte oznámenia)"
+    "dron: „dron“"
    ],
    "notice_type": "cn-standard"
   },
   {
-   "id": "TED-879072-2026",
+   "id": "TED-882878-2026",
+   "source": "TED",
+   "country": "PL",
+   "title": "Poland – Sewerage work – Modernizacja kanału sanitarnego w Lesie Pietrasze",
+   "buyer": "Wodociągi Białostockie Sp. z o.o. w Białymstoku",
+   "published": "2026-12-18",
+   "deadline": "2027-01-22",
+   "cpv": [
+    "45232400",
+    "45232410",
+    "45232411",
+    "90470000"
+   ],
+   "link": "https://ted.europa.eu/en/notice/-/detail/882878-2026",
+   "match": [
+    "vnútorná inšpekcia/kanalizácia: „inspekcją TV“"
+   ],
+   "notice_type": "cn-standard"
+  },
+  {
+   "id": "TED-882707-2026",
+   "source": "TED",
+   "country": "PL",
+   "title": "Poland – Photogrammetry services – Platforma zarządzania zielenią miejską i wsparcia ochrony bioróżnorodności w Kielcach",
+   "buyer": "Gmina Kielce",
+   "published": "2026-12-18",
+   "deadline": "2027-01-18",
+   "cpv": [
+    "48000000",
+    "71354000",
+    "71354100",
+    "71355100",
+    "72312100",
+    "72314000"
+   ],
+   "link": "https://ted.europa.eu/en/notice/-/detail/882707-2026",
+   "match": [
+    "mapovanie: „Photogramm“"
+   ],
+   "notice_type": "cn-standard"
+  },
+  {
+   "id": "TED-883989-2026",
    "source": "TED",
    "country": "SE",
-   "title": "Sweden – Architectural, construction, engineering and inspection services – 87361-1 Projektledare VA",
+   "title": "Sweden – Architectural, construction, engineering and inspection services – 91831 Verksamhetsutvecklare",
    "buyer": "Telge Inköp AB",
-   "published": "2026-12-17",
+   "published": "2026-12-18",
    "deadline": "",
    "cpv": [
     "71000000",
@@ -372,19 +392,19 @@
     "71313000",
     "71313100"
    ],
-   "link": "https://ted.europa.eu/en/notice/-/detail/879072-2026",
+   "link": "https://ted.europa.eu/en/notice/-/detail/883989-2026",
    "match": [
     "vnútorná inšpekcia/kanalizácia: „inšpekčné služb“"
    ],
    "notice_type": "can-standard"
   },
   {
-   "id": "TED-878111-2026",
+   "id": "TED-883306-2026",
    "source": "TED",
    "country": "SE",
-   "title": "Sweden – Architectural, construction, engineering and inspection services – 92818 Bullerberäkning",
+   "title": "Sweden – Architectural, construction, engineering and inspection services – 96003 Senior konsult Exploateringsenheten Södertälje kommun",
    "buyer": "Telge Inköp AB",
-   "published": "2026-12-17",
+   "published": "2026-12-18",
    "deadline": "",
    "cpv": [
     "71000000",
@@ -396,79 +416,7 @@
     "71313000",
     "71313100"
    ],
-   "link": "https://ted.europa.eu/en/notice/-/detail/878111-2026",
-   "match": [
-    "vnútorná inšpekcia/kanalizácia: „inšpekčné služb“"
-   ],
-   "notice_type": "can-standard"
-  },
-  {
-   "id": "TED-876732-2026",
-   "source": "TED",
-   "country": "SE",
-   "title": "Sweden – Architectural, construction, engineering and inspection services – 93098 Samordnad upphandling Jägmästaren 11",
-   "buyer": "Telge Inköp AB",
-   "published": "2026-12-17",
-   "deadline": "",
-   "cpv": [
-    "71000000",
-    "71200000",
-    "71300000",
-    "71310000",
-    "71311000",
-    "71311300",
-    "71313000",
-    "71313100"
-   ],
-   "link": "https://ted.europa.eu/en/notice/-/detail/876732-2026",
-   "match": [
-    "vnútorná inšpekcia/kanalizácia: „inšpekčné služb“"
-   ],
-   "notice_type": "can-standard"
-  },
-  {
-   "id": "TED-875658-2026",
-   "source": "TED",
-   "country": "SE",
-   "title": "Sweden – Architectural, construction, engineering and inspection services – 90918 Geotekniska undersökning och Riskanalys vibrationsalstrande arbeten",
-   "buyer": "Telge Inköp AB",
-   "published": "2026-12-17",
-   "deadline": "",
-   "cpv": [
-    "71000000",
-    "71200000",
-    "71300000",
-    "71310000",
-    "71311000",
-    "71311300",
-    "71313000",
-    "71313100"
-   ],
-   "link": "https://ted.europa.eu/en/notice/-/detail/875658-2026",
-   "match": [
-    "vnútorná inšpekcia/kanalizácia: „inšpekčné služb“"
-   ],
-   "notice_type": "can-standard"
-  },
-  {
-   "id": "TED-875283-2026",
-   "source": "TED",
-   "country": "SE",
-   "title": "Sweden – Architectural, construction, engineering and inspection services – 93837 VA projektör",
-   "buyer": "Telge Inköp AB",
-   "published": "2026-12-17",
-   "deadline": "",
-   "cpv": [
-    "71000000",
-    "71200000",
-    "71300000",
-    "71310000",
-    "71311000",
-    "71311300",
-    "71313000",
-    "71313100"
-   ],
-   "link": "https://ted.europa.eu/en/notice/-/detail/875283-2026",
+   "link": "https://ted.europa.eu/en/notice/-/detail/883306-2026",
    "match": [
     "vnútorná inšpekcia/kanalizácia: „inšpekčné služb“"
    ],
