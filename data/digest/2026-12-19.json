@@ -1,0 +1,85 @@
+{
+ "run_at": "2026-12-19T08:10:57+00:00",
+ "date": "2026-12-19",
+ "window_from": "2026-12-15",
+ "first_run": false,
+ "sources": {
+  "TED": {
+   "status": "ok",
+   "matches": 64,
+   "read": null,
+   "seconds": 13
+  },
+  "DE oeffentlichevergabe.de": {
+   "status": "ok",
+   "matches": 1,
+   "read": 3217,
+   "seconds": 13
+  },
+  "PL BZP": {
+   "status": "ok",
+   "matches": 5,
+   "read": 2255,
+   "seconds": 69
+  },
+  "CH simap": {
+   "status": "ok",
+   "matches": 0,
+   "read": 16,
+   "seconds": 368
+  },
+  "SK ÚVO vestník": {
+   "status": "ok",
+   "matches": 0,
+   "read": 70,
+   "seconds": 87
+  },
+  "SK UVOstat": {
+   "status": "vypnuté (chýba API kľúč)"
+  },
+  "NO Doffin": {
+   "status": "vypnuté (chýba API kľúč)"
+  }
+ },
+ "new_count": 2,
+ "new": [
+  {
+   "id": "DE-e7b53f79-e33b-4987-af07-f8aa925b16ba",
+   "source": "oeffentlichevergabe.de",
+   "country": "DE",
+   "title": "HWSB NB Hubschütz Döllnitz - Sofortsicherung Hubschütz Döllnitz",
+   "buyer": "(Magdeburg)",
+   "published": "2026-12-18",
+   "deadline": "2027-02-09",
+   "cpv": [
+    "43000000",
+    "44000000",
+    "45000000",
+    "71000000"
+   ],
+   "link": "https://www.evergabe-online.de/tenderdetails.html?id=915442",
+   "match": [
+    "mapovanie: „3D-Scan“"
+   ],
+   "description": "Hinweis: In der Zeit vom 18.12.2026 bis einschl. 06.01.2027 können keine Teilnehmerfragen beantwortet werden. . technische Bearbeitung - statische und technische Berechnungen für allgemeine Leistungen - statische und technische Berechnungen für den Stahlwasserbau inkl. Ausrüstungen und Antriebstechnik - Ausführungspläne liefrn für allgemeine Leistungen und Stahlwasserbau inkl. Ausrüstungen und Antriebstechnik Vermessungsleistungen - 3D-Scan der Baugrube nach dem Lenzen Revisionsverschlüsse und Wasserhaltung - Revisionsverschlüsse im Oberwasser (Nadelverschluss) setzen, vorhalten und zurückbaue"
+  },
+  {
+   "id": "PL-2026/BZP00608119",
+   "source": "BZP",
+   "country": "PL",
+   "title": "Elementy do autonomicznego systemu teledetekcyjnego opartego o algorytmy SSN do monitoringu bioróżnorodności użytków rolnych, flory i fauny",
+   "buyer": "INSTYTUT TECHNOLOGICZNO-PRZYRODNICZY - PAŃSTWOWY INSTYTUT BADAWCZY (Falenty)",
+   "published": "2026-12-18",
+   "deadline": "2026-12-28",
+   "cpv": [
+    "32441200",
+    "32441300",
+    "35613000"
+   ],
+   "link": "https://ezamowienia.gov.pl/mo-client-board/bzp/notice-details/id/08df5d1a-c8eb-9645-2a2b-3b0001daa195",
+   "match": [
+    "CPV 35613000 – bezpilotné lietadlá (UAV)"
+   ]
+  }
+ ]
+}
