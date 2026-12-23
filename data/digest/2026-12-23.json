@@ -1,0 +1,382 @@
+{
+ "run_at": "2026-12-23T06:49:36+00:00",
+ "date": "2026-12-23",
+ "window_from": "2026-12-19",
+ "first_run": false,
+ "sources": {
+  "TED": {
+   "status": "ok",
+   "matches": 41,
+   "read": null,
+   "seconds": 11
+  },
+  "DE oeffentlichevergabe.de": {
+   "status": "ok",
+   "matches": 0,
+   "read": 1836,
+   "seconds": 14
+  },
+  "PL BZP": {
+   "status": "ok",
+   "matches": 1,
+   "read": 1427,
+   "seconds": 53
+  },
+  "CH simap": {
+   "status": "ok",
+   "matches": 0,
+   "read": 8,
+   "seconds": 31
+  },
+  "SK ÚVO vestník": {
+   "status": "ok",
+   "matches": 0,
+   "read": 80,
+   "seconds": 47
+  },
+  "SK UVOstat": {
+   "status": "vypnuté (chýba API kľúč)"
+  },
+  "NO Doffin": {
+   "status": "vypnuté (chýba API kľúč)"
+  }
+ },
+ "new_count": 16,
+ "new": [
+  {
+   "id": "TED-895295-2026",
+   "source": "TED",
+   "country": "AT",
+   "title": "Austria – Photogrammetry services – (ProVia-ID 1434) Tunnelscan im Netz der ÖBB-Infrastruktur AG",
+   "buyer": "ÖBB-Infrastruktur AG",
+   "published": "2026-12-23",
+   "deadline": "",
+   "cpv": [
+    "71355100"
+   ],
+   "link": "https://ted.europa.eu/en/notice/-/detail/895295-2026",
+   "match": [
+    "mapovanie: „Photogramm“"
+   ],
+   "notice_type": "qu-sy"
+  },
+  {
+   "id": "TED-896395-2026",
+   "source": "TED",
+   "country": "CH",
+   "title": "Switzerland – Engineering services – Inventarisierung private Liegenschaftsentwässerungen (Ingenieurleistungen)",
+   "buyer": "Gemeinde Oberengstringen Abteilung Bau und Werke",
+   "published": "2026-12-23",
+   "deadline": "",
+   "cpv": [
+    "71300000"
+   ],
+   "link": "https://ted.europa.eu/en/notice/-/detail/896395-2026",
+   "match": [
+    "vnútorná inšpekcia/kanalizácia: „Kanal-TV“"
+   ],
+   "notice_type": "can-standard"
+  },
+  {
+   "id": "TED-898190-2026",
+   "source": "TED",
+   "country": "DE",
+   "title": "Germany – Landscaping work – Außenanlagen",
+   "buyer": "Landratsamt Eichstätt",
+   "published": "2026-12-23",
+   "deadline": "",
+   "cpv": [
+    "45112000",
+    "45112700",
+    "45232450",
+    "45340000"
+   ],
+   "link": "https://ted.europa.eu/en/notice/-/detail/898190-2026",
+   "match": [
+    "TED fulltext (výraz v texte oznámenia)"
+   ],
+   "notice_type": "can-standard"
+  },
+  {
+   "id": "TED-894559-2026",
+   "source": "TED",
+   "country": "DE",
+   "title": "Germany – Sewer survey services – Zustandserfassung Kanalnetz Hüsten - Teilgebiet Hüsten 2 (Hüsten Mitte, Flammberg)",
+   "buyer": "Stadt Arnsberg",
+   "published": "2026-12-23",
+   "deadline": "",
+   "cpv": [
+    "90491000"
+   ],
+   "link": "https://ted.europa.eu/en/notice/-/detail/894559-2026",
+   "match": [
+    "vnútorná inšpekcia/kanalizácia: „TV-Inspektion“",
+    "CPV 90491000 – kontrola kanalizácie (sewer inspection)",
+    "CPV 90491000 – kontrola kanalizácie (sewer inspection)"
+   ],
+   "notice_type": "can-standard"
+  },
+  {
+   "id": "TED-894674-2026",
+   "source": "TED",
+   "country": "DE",
+   "title": "Germany – Aerial mapping services – Luftbild- und Laserscanbefliegung 2027-2029",
+   "buyer": "Landeshauptstadt München, Kommunalreferat",
+   "published": "2026-12-23",
+   "deadline": "2027-02-03",
+   "cpv": [
+    "71354200",
+    "71355100"
+   ],
+   "link": "https://ted.europa.eu/en/notice/-/detail/894674-2026",
+   "match": [
+    "mapovanie: „fotogram“",
+    "CPV 71354200 – letecké mapovanie",
+    "CPV 71354200 – letecké mapovanie"
+   ],
+   "notice_type": "cn-standard"
+  },
+  {
+   "id": "TED-897826-2026",
+   "source": "TED",
+   "country": "GRC; NLD; BEL; PRT; POL; BGR",
+   "title": "Greece, Netherlands, Belgium, Portugal, Poland, Bulgaria – Research and experimental development services – Open Market Consultation (OMC) for a future Pre-Commercial Procurement (PCP) of R&D (research and development) services aimed at stimulating the development of innovative, scalable and replicable digital solutions that help cities reduce greenhouse gas emissions and progress towards their ne",
+   "buyer": "ANAPTYXIAKI ATHINAS ANONYMI ETAIREIA - ANAPTYXIAKOS ORGANISMOS TOPIKIS AYTODIOIKISIS; Gemeente Amsterdam; Stad Gent; Município de Guimarães; Gmina Miasto Rzeszów - Urząd Miasta Rzeszowa (Municipality ",
+   "published": "2026-12-23",
+   "deadline": "",
+   "cpv": [
+    "50111100",
+    "71311200",
+    "71314000",
+    "71314200",
+    "71314300",
+    "71315200",
+    "71354100",
+    "71354200"
+   ],
+   "link": "https://ted.europa.eu/en/notice/-/detail/897826-2026",
+   "match": [
+    "CPV 71354200 – letecké mapovanie"
+   ],
+   "notice_type": "pin-only"
+  },
+  {
+   "id": "TED-896440-2026",
+   "source": "TED",
+   "country": "NO",
+   "title": "Norway – IT services: consulting, software development, Internet and support – ICT consultancy services",
+   "buyer": "Oslo kommune v/ Økonomi- og forvaltningsetaten",
+   "published": "2026-12-23",
+   "deadline": "",
+   "cpv": [
+    "72000000",
+    "72200000",
+    "72212000",
+    "72212100",
+    "72212220",
+    "72220000",
+    "72221000",
+    "72224000"
+   ],
+   "link": "https://ted.europa.eu/en/notice/-/detail/896440-2026",
+   "match": [
+    "TED fulltext (výraz v texte oznámenia)"
+   ],
+   "notice_type": "can-standard"
+  },
+  {
+   "id": "PL-2026/BZP00614463",
+   "source": "BZP",
+   "country": "PL",
+   "title": "„Usługę organizacji kursów zawodowych w ramach projektu Centrum Kompetencji Zawodowych w Powiecie Wielickim III w latach 2026/2027” z podziałem na 5 części",
+   "buyer": "POWIATOWE CENTRUM KSZTŁCENIA ZAWODOWEGO I USTAWICZNEGO (Wieliczka)",
+   "published": "2026-12-22",
+   "deadline": "2027-01-05",
+   "cpv": [
+    "80000000",
+    "80510000",
+    "80530000"
+   ],
+   "link": "https://ezamowienia.gov.pl/mo-client-board/bzp/notice-details/id/08df606c-1795-1f14-2a2b-3b0001dac5b0",
+   "match": [
+    "dron v texte oznámenia: „dron“"
+   ]
+  },
+  {
+   "id": "TED-896871-2026",
+   "source": "TED",
+   "country": "PL",
+   "title": "Poland – Agricultural machinery – Zakup, montaż i uruchomienie nowych maszyn i urządzeń wyposażonych w rozwiązania rolnictwa 4.0 na potrzeby edukacji w zakresie produkcji podstawowych produktów rolnych",
+   "buyer": "Zespół Szkół Centrum Kształcenia Rolniczego im. Ks. dr Jana Dzierżona w Bogdańczowicach",
+   "published": "2026-12-23",
+   "deadline": "",
+   "cpv": [
+    "16000000",
+    "16700000",
+    "34711200"
+   ],
+   "link": "https://ted.europa.eu/en/notice/-/detail/896871-2026",
+   "match": [
+    "dron: „dron“"
+   ],
+   "notice_type": "can-standard"
+  },
+  {
+   "id": "TED-895147-2026",
+   "source": "TED",
+   "country": "PL",
+   "title": "Poland – Firefighting, rescue and safety equipment – Dostawa sprzętu do prowadzenia akcji ratowniczych i usuwania skutków zjawisk katastrofalnych w ramach programu Fundusze Europejskie dla Opolskiego 2021–2027.",
+   "buyer": "STOWARZYSZENIE AGLOMERACJA OPOLSKA",
+   "published": "2026-12-23",
+   "deadline": "2027-01-28",
+   "cpv": [
+    "30213200",
+    "31122000",
+    "31156000",
+    "31158000",
+    "32236000",
+    "32352000",
+    "34144200",
+    "34144213"
+   ],
+   "link": "https://ted.europa.eu/en/notice/-/detail/895147-2026",
+   "match": [
+    "dron: „dron“"
+   ],
+   "notice_type": "cn-standard"
+  },
+  {
+   "id": "TED-899379-2026",
+   "source": "TED",
+   "country": "SI",
+   "title": "Slovenia – Television production services – Najem tehnične opreme in produkcijskega ter izvedbenega kadra za FIS alpsko smučanje: Pokal Vitranc 2027 v Kranjski Gori",
+   "buyer": "RADIOTELEVIZIJA SLOVENIJA javni zavod, Ljubljana",
+   "published": "2026-12-23",
+   "deadline": "",
+   "cpv": [
+    "92221000"
+   ],
+   "link": "https://ted.europa.eu/en/notice/-/detail/899379-2026",
+   "match": [
+    "TED fulltext (výraz v texte oznámenia)"
+   ],
+   "notice_type": "can-standard"
+  },
+  {
+   "id": "TED-899105-2026",
+   "source": "TED",
+   "country": "SK",
+   "title": "Slovakia – Meteorological instruments – Prístrojové vybavenie pre zabezpečenie meteorologických údajov pre modelovanie kvality ovzdušia",
+   "buyer": "Slovenský hydrometeorologický ústav",
+   "published": "2026-12-23",
+   "deadline": "",
+   "cpv": [
+    "30200000",
+    "30236200",
+    "31600000",
+    "31730000",
+    "32572200",
+    "38120000",
+    "38424000",
+    "39515400"
+   ],
+   "link": "https://ted.europa.eu/en/notice/-/detail/899105-2026",
+   "match": [
+    "TED fulltext (výraz v texte oznámenia)"
+   ],
+   "notice_type": "can-standard"
+  },
+  {
+   "id": "TED-898383-2026",
+   "source": "TED",
+   "country": "SK",
+   "title": "Slovakia – Aerial mapping services – Dáta pre vytvorenie tematického 3D modelu",
+   "buyer": "Mesto Žilina",
+   "published": "2026-12-23",
+   "deadline": "2027-01-21",
+   "cpv": [
+    "71354200",
+    "72314000"
+   ],
+   "link": "https://ted.europa.eu/en/notice/-/detail/898383-2026",
+   "match": [
+    "mapovanie: „fotogram“",
+    "CPV 71354200 – letecké mapovanie",
+    "CPV 71354200 – letecké mapovanie"
+   ],
+   "notice_type": "cn-standard"
+  },
+  {
+   "id": "TED-896346-2026",
+   "source": "TED",
+   "country": "SK",
+   "title": "Slovakia – Meteorological instruments – Prístrojové vybavenie pre zabezpečenie meteorologických údajov pre modelovanie kvality ovzdušia",
+   "buyer": "Slovenský hydrometeorologický ústav",
+   "published": "2026-12-23",
+   "deadline": "",
+   "cpv": [
+    "30200000",
+    "30236200",
+    "31600000",
+    "31730000",
+    "32572200",
+    "38120000",
+    "38424000",
+    "39515400"
+   ],
+   "link": "https://ted.europa.eu/en/notice/-/detail/896346-2026",
+   "match": [
+    "mapovanie: „Lidar“"
+   ],
+   "notice_type": "can-standard"
+  },
+  {
+   "id": "TED-895184-2026",
+   "source": "TED",
+   "country": "SK",
+   "title": "Slovakia – Meteorological instruments – Prístrojové vybavenie pre zabezpečenie meteorologických údajov pre modelovanie kvality ovzdušia",
+   "buyer": "Slovenský hydrometeorologický ústav",
+   "published": "2026-12-23",
+   "deadline": "",
+   "cpv": [
+    "30200000",
+    "30236200",
+    "31600000",
+    "31730000",
+    "32572200",
+    "38120000",
+    "38424000",
+    "39515400"
+   ],
+   "link": "https://ted.europa.eu/en/notice/-/detail/895184-2026",
+   "match": [
+    "TED fulltext (výraz v texte oznámenia)"
+   ],
+   "notice_type": "can-standard"
+  },
+  {
+   "id": "TED-894735-2026",
+   "source": "TED",
+   "country": "SK",
+   "title": "Slovakia – Meteorological instruments – Prístrojové vybavenie pre zabezpečenie meteorologických údajov pre modelovanie kvality ovzdušia",
+   "buyer": "Slovenský hydrometeorologický ústav",
+   "published": "2026-12-23",
+   "deadline": "",
+   "cpv": [
+    "30200000",
+    "30236200",
+    "31600000",
+    "31730000",
+    "32572200",
+    "38120000",
+    "38121000",
+    "38424000"
+   ],
+   "link": "https://ted.europa.eu/en/notice/-/detail/894735-2026",
+   "match": [
+    "TED fulltext (výraz v texte oznámenia)"
+   ],
+   "notice_type": "can-standard"
+  }
+ ]
+}
