@@ -1,5 +1,5 @@
 {
- "run_at": "2026-12-24T06:54:56+00:00",
+ "run_at": "2026-12-24T09:04:51+00:00",
  "date": "2026-12-24",
  "window_from": "2026-12-20",
  "first_run": false,
@@ -8,13 +8,13 @@
    "status": "ok",
    "matches": 50,
    "read": null,
-   "seconds": 14
+   "seconds": 9
   },
   "DE oeffentlichevergabe.de": {
    "status": "ok",
    "matches": 0,
    "read": 2615,
-   "seconds": 14
+   "seconds": 13
   },
   "PL BZP": {
    "status": "ok",
@@ -26,13 +26,13 @@
    "status": "ok",
    "matches": 0,
    "read": 8,
-   "seconds": 329
+   "seconds": 275
   },
   "SK ÚVO vestník": {
    "status": "ok",
    "matches": 0,
    "read": 80,
-   "seconds": 47
+   "seconds": 44
   },
   "SK UVOstat": {
    "status": "vypnuté (chýba API kľúč)"
