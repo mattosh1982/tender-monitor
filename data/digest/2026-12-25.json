@@ -1,5 +1,5 @@
 {
- "run_at": "2026-12-25T06:55:25+00:00",
+ "run_at": "2026-12-25T09:15:56+00:00",
  "date": "2026-12-25",
  "window_from": "2026-12-21",
  "first_run": false,
@@ -14,25 +14,25 @@
    "status": "ok",
    "matches": 0,
    "read": 2399,
-   "seconds": 13
+   "seconds": 14
   },
   "PL BZP": {
    "status": "ok",
    "matches": 2,
    "read": 1595,
-   "seconds": 53
+   "seconds": 59
   },
   "CH simap": {
    "status": "ok",
    "matches": 0,
    "read": 8,
-   "seconds": 372
+   "seconds": 277
   },
   "SK ÚVO vestník": {
    "status": "ok",
    "matches": 0,
    "read": 80,
-   "seconds": 47
+   "seconds": 51
   },
   "SK UVOstat": {
    "status": "vypnuté (chýba API kľúč)"
