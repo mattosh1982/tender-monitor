@@ -1,38 +1,38 @@
 {
- "run_at": "2026-12-24T09:04:51+00:00",
- "date": "2026-12-24",
- "window_from": "2026-12-20",
+ "run_at": "2026-12-25T06:55:25+00:00",
+ "date": "2026-12-25",
+ "window_from": "2026-12-21",
  "first_run": false,
  "sources": {
   "TED": {
    "status": "ok",
    "matches": 50,
    "read": null,
-   "seconds": 9
+   "seconds": 13
   },
   "DE oeffentlichevergabe.de": {
    "status": "ok",
    "matches": 0,
-   "read": 2615,
+   "read": 2399,
    "seconds": 13
   },
   "PL BZP": {
    "status": "ok",
    "matches": 2,
-   "read": 1924,
-   "seconds": 67
+   "read": 1595,
+   "seconds": 53
   },
   "CH simap": {
    "status": "ok",
    "matches": 0,
    "read": 8,
-   "seconds": 275
+   "seconds": 372
   },
   "SK ÚVO vestník": {
    "status": "ok",
    "matches": 0,
    "read": 80,
-   "seconds": 44
+   "seconds": 47
   },
   "SK UVOstat": {
    "status": "vypnuté (chýba API kľúč)"
@@ -41,216 +41,6 @@
    "status": "vypnuté (chýba API kľúč)"
   }
  },
- "new_count": 10,
- "new": [
-  {
-   "id": "TED-902786-2026",
-   "source": "TED",
-   "country": "DE",
-   "title": "Germany – Miscellaneous special-purpose machinery – Innovationspartnerschaft zur Konzeptionierung und Bau einer VTOL Drohne - PR271970-2730-W",
-   "buyer": "Fraunhofer-Gesellschaft - Einkauf B12",
-   "published": "2026-12-24",
-   "deadline": "",
-   "cpv": [
-    "42990000"
-   ],
-   "link": "https://ted.europa.eu/en/notice/-/detail/902786-2026",
-   "match": [
-    "dron: „Drohne“"
-   ],
-   "notice_type": "can-standard"
-  },
-  {
-   "id": "TED-902488-2026",
-   "source": "TED",
-   "country": "DE",
-   "title": "Germany – Sewer survey services – VG - Werke - Kanalinspektionsarbeiten",
-   "buyer": "Verbandsgemeinde Wittlich-Land",
-   "published": "2026-12-24",
-   "deadline": "",
-   "cpv": [
-    "90491000"
-   ],
-   "link": "https://ted.europa.eu/en/notice/-/detail/902488-2026",
-   "match": [
-    "vnútorná inšpekcia/kanalizácia: „Kanalinspektion“",
-    "CPV 90491000 – kontrola kanalizácie (sewer inspection)",
-    "CPV 90491000 – kontrola kanalizácie (sewer inspection)",
-    "CPV 90491000 – kontrola kanalizácie (sewer inspection)"
-   ],
-   "notice_type": "can-standard"
-  },
-  {
-   "id": "TED-902008-2026",
-   "source": "TED",
-   "country": "DE",
-   "title": "Germany – Sewer cleaning services – RV: Unterhaltung Entwässerungseinrichtungen inkl. 24h-Notdienst AM Plauen",
-   "buyer": "Die Autobahn GmbH des Bundes - NL Nordbayern",
-   "published": "2026-12-24",
-   "deadline": "2027-01-26",
-   "cpv": [
-    "71600000",
-    "90470000",
-    "90491000",
-    "90610000",
-    "90642000"
-   ],
-   "link": "https://ted.europa.eu/en/notice/-/detail/902008-2026",
-   "match": [
-    "CPV 90491000 – kontrola kanalizácie (sewer inspection)",
-    "CPV 90491000 – kontrola kanalizácie (sewer inspection)"
-   ],
-   "notice_type": "cn-standard"
-  },
-  {
-   "id": "TED-901735-2026",
-   "source": "TED",
-   "country": "DE",
-   "title": "Germany – Sewer cleaning services – RV: Unterhaltung Entwässerungseinrichtungen inkl. 24h-Notdienst AM Thurnau",
-   "buyer": "Die Autobahn GmbH des Bundes - NL Nordbayern",
-   "published": "2026-12-24",
-   "deadline": "2027-01-28",
-   "cpv": [
-    "71600000",
-    "90470000",
-    "90491000",
-    "90610000",
-    "90642000"
-   ],
-   "link": "https://ted.europa.eu/en/notice/-/detail/901735-2026",
-   "match": [
-    "CPV 90491000 – kontrola kanalizácie (sewer inspection)",
-    "CPV 90491000 – kontrola kanalizácie (sewer inspection)"
-   ],
-   "notice_type": "cn-standard"
-  },
-  {
-   "id": "TED-901049-2026",
-   "source": "TED",
-   "country": "DE",
-   "title": "Germany – Laboratory building construction work – 26E Heizungs und Sanitaeranlagen",
-   "buyer": "Staatliches Bauamt Bayreuth",
-   "published": "2026-12-24",
-   "deadline": "",
-   "cpv": [
-    "45214610",
-    "45331000",
-    "45332400"
-   ],
-   "link": "https://ted.europa.eu/en/notice/-/detail/901049-2026",
-   "match": [
-    "vnútorná inšpekcia/kanalizácia: „TV-Inspektion“"
-   ],
-   "notice_type": "can-standard"
-  },
-  {
-   "id": "TED-900657-2026",
-   "source": "TED",
-   "country": "DE",
-   "title": "Germany – Sewer cleaning services – Kanal- und Senkenreinigung im Stadtgebiet Kaarst 2027/2028",
-   "buyer": "Stadt Kaarst - Der Bürgermeister",
-   "published": "2026-12-24",
-   "deadline": "",
-   "cpv": [
-    "90470000",
-    "90491000"
-   ],
-   "link": "https://ted.europa.eu/en/notice/-/detail/900657-2026",
-   "match": [
-    "vnútorná inšpekcia/kanalizácia: „Kanal-TV“",
-    "CPV 90491000 – kontrola kanalizácie (sewer inspection)",
-    "CPV 90491000 – kontrola kanalizácie (sewer inspection)"
-   ],
-   "notice_type": "can-standard"
-  },
-  {
-   "id": "TED-900863-2026",
-   "source": "TED",
-   "country": "DE",
-   "title": "Germany – Aerial mapping services – Bayernbefliegung 2027, LDBV",
-   "buyer": "Freistaat Bayern vertreten durch das Bayerische Landesamt für Steuern - Zentrale Vergabestelle -",
-   "published": "2026-12-24",
-   "deadline": "2027-02-02",
-   "cpv": [
-    "71354200"
-   ],
-   "link": "https://ted.europa.eu/en/notice/-/detail/900863-2026",
-   "match": [
-    "mapovanie: „fotogram“",
-    "CPV 71354200 – letecké mapovanie",
-    "CPV 71354200 – letecké mapovanie",
-    "CPV 71354200 – letecké mapovanie",
-    "CPV 71354200 – letecké mapovanie",
-    "CPV 71354200 – letecké mapovanie",
-    "CPV 71354200 – letecké mapovanie",
-    "CPV 71354200 – letecké mapovanie",
-    "CPV 71354200 – letecké mapovanie",
-    "CPV 71354200 – letecké mapovanie",
-    "CPV 71354200 – letecké mapovanie",
-    "CPV 71354200 – letecké mapovanie",
-    "CPV 71354200 – letecké mapovanie",
-    "CPV 71354200 – letecké mapovanie",
-    "CPV 71354200 – letecké mapovanie",
-    "CPV 71354200 – letecké mapovanie"
-   ],
-   "notice_type": "cn-standard"
-  },
-  {
-   "id": "TED-902503-2026",
-   "source": "TED",
-   "country": "NO",
-   "title": "Norway – Business and management consultancy and related services – Avinor AS - T-193442 - Framework agreement - ORAT and operational tests",
-   "buyer": "AVINOR AS",
-   "published": "2026-12-24",
-   "deadline": "2027-02-01",
-   "cpv": [
-    "79400000"
-   ],
-   "link": "https://ted.europa.eu/en/notice/-/detail/902503-2026",
-   "match": [
-    "TED fulltext (výraz v texte oznámenia)"
-   ],
-   "notice_type": "cn-standard"
-  },
-  {
-   "id": "TED-901442-2026",
-   "source": "TED",
-   "country": "NO",
-   "title": "Norway – Engineering design services – Competition: Contract for Consultancy and Engineering Design Services for Grenland Treatment Facility (GRA).",
-   "buyer": "PPM PROSJEKT OSLO AS; Porsgrunn Kommune",
-   "published": "2026-12-24",
-   "deadline": "2027-02-08",
-   "cpv": [
-    "71000000",
-    "71200000",
-    "71300000",
-    "71310000",
-    "71311000",
-    "71311300",
-    "71312000",
-    "71313000"
-   ],
-   "link": "https://ted.europa.eu/en/notice/-/detail/901442-2026",
-   "match": [
-    "TED fulltext (výraz v texte oznámenia)"
-   ],
-   "notice_type": "cn-standard"
-  },
-  {
-   "id": "PL-2026/BZP00615375",
-   "source": "BZP",
-   "country": "PL",
-   "title": "Zakup usług szkoleniowych - szkolenie Pilot BSP STS-01 dla studentów i studentek SGGW oraz szkolenie Pilot BSP STS-01 i STS-02 dla nauczycieli i nauczycielek akademickich SGGW",
-   "buyer": "SZKOŁA GŁÓWNA GOSPODARSTWA WIEJSKIEGO W WARSZAWIE (Warszawa)",
-   "published": "2026-12-23",
-   "deadline": "2027-01-11",
-   "cpv": [
-    "80500000"
-   ],
-   "link": "https://ezamowienia.gov.pl/mo-client-board/bzp/notice-details/id/08df60d9-e5f7-c2a7-2a2b-3b0001dacc78",
-   "match": [
-    "dron: „BSP“"
-   ]
-  }
- ]
+ "new_count": 0,
+ "new": []
 }
