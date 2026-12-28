@@ -1,0 +1,66 @@
+{
+ "run_at": "2026-12-28T06:51:37+00:00",
+ "date": "2026-12-28",
+ "window_from": "2026-12-24",
+ "first_run": false,
+ "sources": {
+  "TED": {
+   "status": "ok",
+   "matches": 10,
+   "read": null,
+   "seconds": 11
+  },
+  "DE oeffentlichevergabe.de": {
+   "status": "ok",
+   "matches": 0,
+   "read": 731,
+   "seconds": 11
+  },
+  "PL BZP": {
+   "status": "ok",
+   "matches": 0,
+   "read": 9,
+   "seconds": 18
+  },
+  "CH simap": {
+   "status": "ok",
+   "matches": 0,
+   "read": 0,
+   "seconds": 180
+  },
+  "SK ÚVO vestník": {
+   "status": "ok",
+   "matches": 0,
+   "read": 80,
+   "seconds": 49
+  },
+  "SK UVOstat": {
+   "status": "vypnuté (chýba API kľúč)"
+  },
+  "NO Doffin": {
+   "status": "vypnuté (chýba API kľúč)"
+  }
+ },
+ "new_count": 1,
+ "new": [
+  {
+   "id": "TED-904181-2026",
+   "source": "TED",
+   "country": "PL",
+   "title": "Poland – Surveillance and security systems and devices – Instalacja Systemów Detekcji Zagrożeń oraz Systemów Detekcji i Neutralizacji BSP na obiektach KSE.",
+   "buyer": "Polskie Sieci Elektroenergetyczne Spółka Akcyjna",
+   "published": "2026-12-28",
+   "deadline": "2027-01-11",
+   "cpv": [
+    "34900000",
+    "35000000",
+    "35120000"
+   ],
+   "link": "https://ted.europa.eu/en/notice/-/detail/904181-2026",
+   "match": [
+    "dron: „BSP“"
+   ],
+   "notice_type": "cn-standard"
+  }
+ ]
+}
