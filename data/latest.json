@@ -1,38 +1,38 @@
 {
- "run_at": "2026-12-28T10:03:01+00:00",
- "date": "2026-12-28",
- "window_from": "2026-12-24",
+ "run_at": "2026-12-29T06:57:59+00:00",
+ "date": "2026-12-29",
+ "window_from": "2026-12-25",
  "first_run": false,
  "sources": {
   "TED": {
    "status": "ok",
-   "matches": 10,
+   "matches": 4,
    "read": null,
-   "seconds": 12
+   "seconds": 14
   },
   "DE oeffentlichevergabe.de": {
    "status": "ok",
    "matches": 0,
-   "read": 731,
-   "seconds": 14
+   "read": 129,
+   "seconds": 12
   },
   "PL BZP": {
    "status": "ok",
    "matches": 0,
-   "read": 63,
-   "seconds": 21
+   "read": 390,
+   "seconds": 24
   },
   "CH simap": {
    "status": "ok",
    "matches": 0,
    "read": 0,
-   "seconds": 336
+   "seconds": 328
   },
   "SK ÚVO vestník": {
    "status": "ok",
-   "matches": 0,
-   "read": 80,
-   "seconds": 60
+   "matches": 1,
+   "read": 125,
+   "seconds": 283
   },
   "SK UVOstat": {
    "status": "vypnuté (chýba API kľúč)"
@@ -41,26 +41,86 @@
    "status": "vypnuté (chýba API kľúč)"
   }
  },
- "new_count": 1,
+ "new_count": 4,
  "new": [
   {
-   "id": "TED-904181-2026",
+   "id": "TED-906833-2026",
+   "source": "TED",
+   "country": "CZ",
+   "title": "Czechia – Flow-measuring equipment – Hydrometrická přístrojová technika",
+   "buyer": "Český hydrometeorologický ústav",
+   "published": "2026-12-29",
+   "deadline": "",
+   "cpv": [
+    "35613000",
+    "38421000"
+   ],
+   "link": "https://ted.europa.eu/en/notice/-/detail/906833-2026",
+   "match": [
+    "CPV 35613000 – bezpilotné lietadlá (UAV)",
+    "CPV 35613000 – bezpilotné lietadlá (UAV)"
+   ],
+   "notice_type": "can-standard"
+  },
+  {
+   "id": "TED-906059-2026",
    "source": "TED",
    "country": "PL",
-   "title": "Poland – Surveillance and security systems and devices – Instalacja Systemów Detekcji Zagrożeń oraz Systemów Detekcji i Neutralizacji BSP na obiektach KSE.",
-   "buyer": "Polskie Sieci Elektroenergetyczne Spółka Akcyjna",
-   "published": "2026-12-28",
-   "deadline": "2027-01-11",
+   "title": "Poland – Miscellaneous furniture and equipment – Ekspozycja multimedialna na zamku w Uniejowie",
+   "buyer": "Przedsiębiorstwo Gospodarki Komunalnej Termy Uniejów Sp. z o.o. w Uniejowie",
+   "published": "2026-12-29",
+   "deadline": "2027-01-15",
    "cpv": [
-    "34900000",
-    "35000000",
-    "35120000"
+    "32321200",
+    "32322000",
+    "38652100",
+    "39150000",
+    "39154000",
+    "45212310",
+    "45310000",
+    "45442100"
    ],
-   "link": "https://ted.europa.eu/en/notice/-/detail/904181-2026",
+   "link": "https://ted.europa.eu/en/notice/-/detail/906059-2026",
    "match": [
-    "dron: „BSP“"
+    "TED fulltext (výraz v texte oznámenia)"
    ],
    "notice_type": "cn-standard"
+  },
+  {
+   "id": "TED-905682-2026",
+   "source": "TED",
+   "country": "PL",
+   "title": "Poland – Sewerage work – Modernizacja kanału sanitarnego w Lesie Pietrasze",
+   "buyer": "Wodociągi Białostockie Sp. z o.o. w Białymstoku",
+   "published": "2026-12-29",
+   "deadline": "2027-02-15",
+   "cpv": [
+    "45232400",
+    "45232410",
+    "45232411",
+    "90470000"
+   ],
+   "link": "https://ted.europa.eu/en/notice/-/detail/905682-2026",
+   "match": [
+    "vnútorná inšpekcia/kanalizácia: „inspekcją TV“"
+   ],
+   "notice_type": "cn-standard"
+  },
+  {
+   "id": "SK-UVO-1431553",
+   "source": "ÚVO vestník",
+   "country": "SK",
+   "title": "Dáta pre vytvorenie tematického 3D modelu",
+   "buyer": "Mesto Žilina",
+   "published": "2026-12-29",
+   "deadline": "2027-01-21",
+   "cpv": [],
+   "link": "https://www.uvo.gov.sk/vestnik-a-registre/vestnik/oznamenie/detail/1431553",
+   "match": [
+    "mapovanie: „Letecké mapov“"
+   ],
+   "description": "Predmetom zákazky je uzavretie Zmluvy o dielo na:",
+   "value_eur": "194 418.33"
   }
  ]
 }
