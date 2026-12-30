@@ -1,0 +1,112 @@
+{
+ "run_at": "2026-12-30T06:51:11+00:00",
+ "date": "2026-12-30",
+ "window_from": "2026-12-26",
+ "first_run": false,
+ "sources": {
+  "TED": {
+   "status": "ok",
+   "matches": 6,
+   "read": null,
+   "seconds": 13
+  },
+  "DE oeffentlichevergabe.de": {
+   "status": "ok",
+   "matches": 0,
+   "read": 269,
+   "seconds": 13
+  },
+  "PL BZP": {
+   "status": "ok",
+   "matches": 1,
+   "read": 1071,
+   "seconds": 46
+  },
+  "CH simap": {
+   "status": "ok",
+   "matches": 0,
+   "read": 0,
+   "seconds": 169
+  },
+  "SK ÚVO vestník": {
+   "status": "ok",
+   "matches": 0,
+   "read": 0,
+   "seconds": 1
+  },
+  "SK UVOstat": {
+   "status": "vypnuté (chýba API kľúč)"
+  },
+  "NO Doffin": {
+   "status": "vypnuté (chýba API kľúč)"
+  }
+ },
+ "new_count": 3,
+ "new": [
+  {
+   "id": "TED-908447-2026",
+   "source": "TED",
+   "country": "NO",
+   "title": "Norway – Project-management services other than for construction work – Project and programme management as well as financial analysis - Contract award",
+   "buyer": "NORGES BANK",
+   "published": "2026-12-30",
+   "deadline": "",
+   "cpv": [
+    "72220000",
+    "72224000",
+    "72266000",
+    "72600000",
+    "79300000",
+    "79311400",
+    "79412000",
+    "79421000"
+   ],
+   "link": "https://ted.europa.eu/en/notice/-/detail/908447-2026",
+   "match": [
+    "TED fulltext (výraz v texte oznámenia)"
+   ],
+   "notice_type": "can-standard"
+  },
+  {
+   "id": "PL-2026/BZP00621638",
+   "source": "BZP",
+   "country": "PL",
+   "title": "Koncepcja, przygotowanie i realizacja cyklu filmowego pod nazwą \"Wielkopolska Zoom\" promującego bieżącą działalność Samorządu Województwa Wielkopolskiego w latach 2027-2029",
+   "buyer": "Województwo Wielkopolskie z siedzibą Urzędu Marszałkowskiego Województwa Wielkopolskiego w Poznaniu (Poznań)",
+   "published": "2026-12-29",
+   "deadline": "2027-01-11",
+   "cpv": [
+    "92111210",
+    "92111250"
+   ],
+   "link": "https://ezamowienia.gov.pl/mo-client-board/bzp/notice-details/id/08df65a9-45a3-9946-2a2b-3b0001daee81",
+   "match": [
+    "dron v texte oznámenia: „dron“"
+   ]
+  },
+  {
+   "id": "TED-909577-2026",
+   "source": "TED",
+   "country": "PL",
+   "title": "Poland – Construction work – Budowa nowej zajezdni tramwajowej przy ul. Szosa Bydgoska oraz budowa nowej linii tramwajowej na odcinku od pętli Motoarena na zachód Torunia.",
+   "buyer": "Miejski Zakład Komunikacji w Toruniu spółka z ograniczoną odpowiedzialnością",
+   "published": "2026-12-30",
+   "deadline": "2027-01-12",
+   "cpv": [
+    "31174000",
+    "31213100",
+    "31213300",
+    "31682540",
+    "32323500",
+    "32412100",
+    "42961100",
+    "44613110"
+   ],
+   "link": "https://ted.europa.eu/en/notice/-/detail/909577-2026",
+   "match": [
+    "TED fulltext (výraz v texte oznámenia)"
+   ],
+   "notice_type": "cn-standard"
+  }
+ ]
+}

@@ -1,36 +1,38 @@
 {
- "run_at": "2026-12-29T09:54:16+00:00",
- "date": "2026-12-29",
- "window_from": "2026-12-25",
+ "run_at": "2026-12-30T06:51:11+00:00",
+ "date": "2026-12-30",
+ "window_from": "2026-12-26",
  "first_run": false,
  "sources": {
   "TED": {
    "status": "ok",
-   "matches": 4,
+   "matches": 6,
    "read": null,
-   "seconds": 8
+   "seconds": 13
   },
   "DE oeffentlichevergabe.de": {
-   "status": "chyba",
-   "error": "oeffentlichevergabe.de HTTP 0 pre 2026-12-28"
+   "status": "ok",
+   "matches": 0,
+   "read": 269,
+   "seconds": 13
   },
   "PL BZP": {
    "status": "ok",
-   "matches": 0,
-   "read": 507,
-   "seconds": 31
+   "matches": 1,
+   "read": 1071,
+   "seconds": 46
   },
   "CH simap": {
    "status": "ok",
    "matches": 0,
    "read": 0,
-   "seconds": 34
+   "seconds": 169
   },
   "SK ÚVO vestník": {
    "status": "ok",
    "matches": 0,
-   "read": 125,
-   "seconds": 164
+   "read": 0,
+   "seconds": 1
   },
   "SK UVOstat": {
    "status": "vypnuté (chýba API kľúč)"
@@ -39,86 +41,72 @@
    "status": "vypnuté (chýba API kľúč)"
   }
  },
- "new_count": 4,
+ "new_count": 3,
  "new": [
   {
-   "id": "TED-906833-2026",
+   "id": "TED-908447-2026",
    "source": "TED",
-   "country": "CZ",
-   "title": "Czechia – Flow-measuring equipment – Hydrometrická přístrojová technika",
-   "buyer": "Český hydrometeorologický ústav",
-   "published": "2026-12-29",
+   "country": "NO",
+   "title": "Norway – Project-management services other than for construction work – Project and programme management as well as financial analysis - Contract award",
+   "buyer": "NORGES BANK",
+   "published": "2026-12-30",
    "deadline": "",
    "cpv": [
-    "35613000",
-    "38421000"
+    "72220000",
+    "72224000",
+    "72266000",
+    "72600000",
+    "79300000",
+    "79311400",
+    "79412000",
+    "79421000"
    ],
-   "link": "https://ted.europa.eu/en/notice/-/detail/906833-2026",
+   "link": "https://ted.europa.eu/en/notice/-/detail/908447-2026",
    "match": [
-    "CPV 35613000 – bezpilotné lietadlá (UAV)",
-    "CPV 35613000 – bezpilotné lietadlá (UAV)"
+    "TED fulltext (výraz v texte oznámenia)"
    ],
    "notice_type": "can-standard"
   },
   {
-   "id": "TED-906059-2026",
+   "id": "PL-2026/BZP00621638",
+   "source": "BZP",
+   "country": "PL",
+   "title": "Koncepcja, przygotowanie i realizacja cyklu filmowego pod nazwą \"Wielkopolska Zoom\" promującego bieżącą działalność Samorządu Województwa Wielkopolskiego w latach 2027-2029",
+   "buyer": "Województwo Wielkopolskie z siedzibą Urzędu Marszałkowskiego Województwa Wielkopolskiego w Poznaniu (Poznań)",
+   "published": "2026-12-29",
+   "deadline": "2027-01-11",
+   "cpv": [
+    "92111210",
+    "92111250"
+   ],
+   "link": "https://ezamowienia.gov.pl/mo-client-board/bzp/notice-details/id/08df65a9-45a3-9946-2a2b-3b0001daee81",
+   "match": [
+    "dron v texte oznámenia: „dron“"
+   ]
+  },
+  {
+   "id": "TED-909577-2026",
    "source": "TED",
    "country": "PL",
-   "title": "Poland – Miscellaneous furniture and equipment – Ekspozycja multimedialna na zamku w Uniejowie",
-   "buyer": "Przedsiębiorstwo Gospodarki Komunalnej Termy Uniejów Sp. z o.o. w Uniejowie",
-   "published": "2026-12-29",
-   "deadline": "2027-01-15",
+   "title": "Poland – Construction work – Budowa nowej zajezdni tramwajowej przy ul. Szosa Bydgoska oraz budowa nowej linii tramwajowej na odcinku od pętli Motoarena na zachód Torunia.",
+   "buyer": "Miejski Zakład Komunikacji w Toruniu spółka z ograniczoną odpowiedzialnością",
+   "published": "2026-12-30",
+   "deadline": "2027-01-12",
    "cpv": [
-    "32321200",
-    "32322000",
-    "38652100",
-    "39150000",
-    "39154000",
-    "45212310",
-    "45310000",
-    "45442100"
+    "31174000",
+    "31213100",
+    "31213300",
+    "31682540",
+    "32323500",
+    "32412100",
+    "42961100",
+    "44613110"
    ],
-   "link": "https://ted.europa.eu/en/notice/-/detail/906059-2026",
+   "link": "https://ted.europa.eu/en/notice/-/detail/909577-2026",
    "match": [
     "TED fulltext (výraz v texte oznámenia)"
    ],
    "notice_type": "cn-standard"
-  },
-  {
-   "id": "TED-905682-2026",
-   "source": "TED",
-   "country": "PL",
-   "title": "Poland – Sewerage work – Modernizacja kanału sanitarnego w Lesie Pietrasze",
-   "buyer": "Wodociągi Białostockie Sp. z o.o. w Białymstoku",
-   "published": "2026-12-29",
-   "deadline": "2027-02-15",
-   "cpv": [
-    "45232400",
-    "45232410",
-    "45232411",
-    "90470000"
-   ],
-   "link": "https://ted.europa.eu/en/notice/-/detail/905682-2026",
-   "match": [
-    "vnútorná inšpekcia/kanalizácia: „inspekcją TV“"
-   ],
-   "notice_type": "cn-standard"
-  },
-  {
-   "id": "SK-UVO-1431553",
-   "source": "ÚVO vestník",
-   "country": "SK",
-   "title": "Dáta pre vytvorenie tematického 3D modelu",
-   "buyer": "Mesto Žilina",
-   "published": "2026-12-29",
-   "deadline": "2027-01-21",
-   "cpv": [],
-   "link": "https://www.uvo.gov.sk/vestnik-a-registre/vestnik/oznamenie/detail/1431553",
-   "match": [
-    "mapovanie: „Letecké mapov“"
-   ],
-   "description": "Predmetom zákazky je uzavretie Zmluvy o dielo na:",
-   "value_eur": "194 418.33"
   }
  ]
 }
