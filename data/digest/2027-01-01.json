@@ -1,0 +1,85 @@
+{
+ "run_at": "2027-01-01T06:56:23+00:00",
+ "date": "2027-01-01",
+ "window_from": "2026-12-28",
+ "first_run": false,
+ "sources": {
+  "TED": {
+   "status": "ok",
+   "matches": 16,
+   "read": null,
+   "seconds": 8
+  },
+  "DE oeffentlichevergabe.de": {
+   "status": "chyba",
+   "error": "oeffentlichevergabe.de HTTP 0 pre 2026-12-31"
+  },
+  "PL BZP": {
+   "status": "ok",
+   "matches": 4,
+   "read": 2587,
+   "seconds": 90
+  },
+  "CH simap": {
+   "status": "ok",
+   "matches": 0,
+   "read": 0,
+   "seconds": 34
+  },
+  "SK ÚVO vestník": {
+   "status": "ok",
+   "matches": 0,
+   "read": 0,
+   "seconds": 1
+  },
+  "SK UVOstat": {
+   "status": "vypnuté (chýba API kľúč)"
+  },
+  "NO Doffin": {
+   "status": "vypnuté (chýba API kľúč)"
+  }
+ },
+ "new_count": 2,
+ "new": [
+  {
+   "id": "PL-2026/BZP00628235",
+   "source": "BZP",
+   "country": "PL",
+   "title": "Kursy i szkolenia – projekt „Podniesienie jakości szkolnictwa zawodowego na terenie Powiatu Słupskiego na potrzeby rynku pracy (przedsięwzięcie II)” – etap 3",
+   "buyer": "POWIAT SŁUPSKI (Słupsk)",
+   "published": "2026-12-31",
+   "deadline": "2027-01-15",
+   "cpv": [
+    "80000000",
+    "80411000",
+    "80500000",
+    "80530000",
+    "80533100",
+    "80580000"
+   ],
+   "link": "https://ezamowienia.gov.pl/mo-client-board/bzp/notice-details/id/08df6728-1acf-66ba-2a2b-3b0001db1695",
+   "match": [
+    "dron v texte oznámenia: „dron“"
+   ]
+  },
+  {
+   "id": "PL-2026/BZP00628396",
+   "source": "BZP",
+   "country": "PL",
+   "title": "„Opracowanie i dostarczenie produktów i analiz fotogrametrycznych”",
+   "buyer": "Gmina Dąbrowa Górnicza (Dąbrowa Górnicza)",
+   "published": "2026-12-31",
+   "deadline": "2027-01-11",
+   "cpv": [
+    "71355100",
+    "72310000",
+    "72320000",
+    "72415000"
+   ],
+   "link": "https://ezamowienia.gov.pl/mo-client-board/bzp/notice-details/id/08df672a-b847-3a81-2a2b-3b0001db1743",
+   "match": [
+    "mapovanie: „fotogram“"
+   ]
+  }
+ ]
+}

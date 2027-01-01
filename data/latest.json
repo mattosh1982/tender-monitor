@@ -1,7 +1,7 @@
 {
- "run_at": "2026-12-31T09:47:53+00:00",
- "date": "2026-12-31",
- "window_from": "2026-12-27",
+ "run_at": "2027-01-01T06:56:23+00:00",
+ "date": "2027-01-01",
+ "window_from": "2026-12-28",
  "first_run": false,
  "sources": {
   "TED": {
@@ -12,13 +12,13 @@
   },
   "DE oeffentlichevergabe.de": {
    "status": "chyba",
-   "error": "oeffentlichevergabe.de HTTP 0 pre 2026-12-30"
+   "error": "oeffentlichevergabe.de HTTP 0 pre 2026-12-31"
   },
   "PL BZP": {
    "status": "ok",
-   "matches": 2,
-   "read": 2332,
-   "seconds": 84
+   "matches": 4,
+   "read": 2587,
+   "seconds": 90
   },
   "CH simap": {
    "status": "ok",
@@ -27,8 +27,10 @@
    "seconds": 34
   },
   "SK ÚVO vestník": {
-   "status": "chyba",
-   "error": "ÚVO RSS HTTP 0"
+   "status": "ok",
+   "matches": 0,
+   "read": 0,
+   "seconds": 1
   },
   "SK UVOstat": {
    "status": "vypnuté (chýba API kľúč)"
@@ -37,230 +39,47 @@
    "status": "vypnuté (chýba API kľúč)"
   }
  },
- "new_count": 11,
+ "new_count": 2,
  "new": [
   {
-   "id": "TED-912566-2026",
-   "source": "TED",
-   "country": "DE",
-   "title": "Germany – Sewer survey services – Kanalnetzverfilmung EKVO 2027 OT Neudorf",
-   "buyer": "Gemeinde Graben-Neudorf",
-   "published": "2026-12-31",
-   "deadline": "2027-01-29",
-   "cpv": [
-    "90491000"
-   ],
-   "link": "https://ted.europa.eu/en/notice/-/detail/912566-2026",
-   "match": [
-    "vnútorná inšpekcia/kanalizácia: „Inspekce kanaliz“",
-    "CPV 90491000 – kontrola kanalizácie (sewer inspection)",
-    "CPV 90491000 – kontrola kanalizácie (sewer inspection)"
-   ],
-   "notice_type": "cn-standard"
-  },
-  {
-   "id": "TED-911953-2026",
-   "source": "TED",
-   "country": "DE",
-   "title": "Germany – Monitoring and control services – Messdienstleistungen für die Kanalnetz-Messkampagne 2027 und 2028 bzw. 2029 im Stadtgebiet Kassel",
-   "buyer": "Magistrat der Stadt Kassel",
-   "published": "2026-12-31",
-   "deadline": "",
-   "cpv": [
-    "38421000",
-    "50410000",
-    "51200000",
-    "71356000",
-    "71630000",
-    "71631440",
-    "71700000",
-    "72300000"
-   ],
-   "link": "https://ted.europa.eu/en/notice/-/detail/911953-2026",
-   "match": [
-    "CPV 90491000 – kontrola kanalizácie (sewer inspection)",
-    "CPV 90491000 – kontrola kanalizácie (sewer inspection)"
-   ],
-   "notice_type": "can-standard"
-  },
-  {
-   "id": "PL-2026/BZP00624570",
+   "id": "PL-2026/BZP00628235",
    "source": "BZP",
    "country": "PL",
-   "title": "Opracowanie dokumentacji projektowo-kosztorysowej wszystkich branż wraz z nadzorem autorskim",
-   "buyer": "Państwowy Instytut Weterynaryjny - Państwowy Instytut Badawczy (Puławy)",
-   "published": "2026-12-30",
-   "deadline": "2027-01-12",
-   "cpv": [
-    "71220000",
-    "71242000",
-    "71246000",
-    "71248000",
-    "71321000",
-    "71327000"
-   ],
-   "link": "https://ezamowienia.gov.pl/mo-client-board/bzp/notice-details/id/08df6662-f880-0ddf-2a2b-3b0001db0388",
-   "match": [
-    "dron v texte oznámenia: „BSL“"
-   ]
-  },
-  {
-   "id": "TED-913149-2026",
-   "source": "TED",
-   "country": "PL",
-   "title": "Poland – Vessel insurance services – Ubezpieczenie osób i mienia Urzędu Morskiego w Gdyni",
-   "buyer": "Dyrektor Urzędu Morskiego w Gdyni",
-   "published": "2026-12-31",
-   "deadline": "",
-   "cpv": [
-    "66512100",
-    "66514110",
-    "66514140",
-    "66514150",
-    "66515411",
-    "66516200",
-    "66516300"
-   ],
-   "link": "https://ted.europa.eu/en/notice/-/detail/913149-2026",
-   "match": [
-    "dron: „bezzałogow“"
-   ],
-   "notice_type": "can-standard"
-  },
-  {
-   "id": "TED-913079-2026",
-   "source": "TED",
-   "country": "PL",
-   "title": "Poland – Helicopters – Dostawa śmigłowców wielozadaniowych",
-   "buyer": "Komenda Główna Straży Granicznej",
-   "published": "2026-12-31",
-   "deadline": "",
-   "cpv": [
-    "34711500"
-   ],
-   "link": "https://ted.europa.eu/en/notice/-/detail/913079-2026",
-   "match": [
-    "TED fulltext (výraz v texte oznámenia)"
-   ],
-   "notice_type": "can-standard"
-  },
-  {
-   "id": "TED-913001-2026",
-   "source": "TED",
-   "country": "PL",
-   "title": "Poland – Teaching supplies – Dostawa wyposażenia pracowni dydaktycznych w ramach projektu pn.: „VR i Przemysł 4.0 dla Technikum w Kleszczowie” z podziałem na części – etap 2",
-   "buyer": "Zespół Szkół Ponadpodstawowych w Kleszczowie",
-   "published": "2026-12-31",
-   "deadline": "2027-01-14",
-   "cpv": [
-    "39162110"
-   ],
-   "link": "https://ted.europa.eu/en/notice/-/detail/913001-2026",
-   "match": [
-    "dron: „dron“"
-   ],
-   "notice_type": "cn-standard"
-  },
-  {
-   "id": "TED-912116-2026",
-   "source": "TED",
-   "country": "PL",
-   "title": "Poland – Motor vehicles – Dostawa pojazdów obserwacyjnych.",
-   "buyer": "Komenda Główna Straży Granicznej",
+   "title": "Kursy i szkolenia – projekt „Podniesienie jakości szkolnictwa zawodowego na terenie Powiatu Słupskiego na potrzeby rynku pracy (przedsięwzięcie II)” – etap 3",
+   "buyer": "POWIAT SŁUPSKI (Słupsk)",
    "published": "2026-12-31",
    "deadline": "2027-01-15",
    "cpv": [
-    "32323500",
-    "34100000",
-    "34971000"
+    "80000000",
+    "80411000",
+    "80500000",
+    "80530000",
+    "80533100",
+    "80580000"
    ],
-   "link": "https://ted.europa.eu/en/notice/-/detail/912116-2026",
+   "link": "https://ezamowienia.gov.pl/mo-client-board/bzp/notice-details/id/08df6728-1acf-66ba-2a2b-3b0001db1695",
    "match": [
-    "dron: „Bezzałogow“"
-   ],
-   "notice_type": "cn-standard"
+    "dron v texte oznámenia: „dron“"
+   ]
   },
   {
-   "id": "TED-911470-2026",
-   "source": "TED",
+   "id": "PL-2026/BZP00628396",
+   "source": "BZP",
    "country": "PL",
-   "title": "Poland – Surveillance and security systems and devices – Instalacja Systemów Detekcji Zagrożeń oraz Systemów Detekcji i Neutralizacji BSP na obiektach KSE.",
-   "buyer": "Polskie Sieci Elektroenergetyczne Spółka Akcyjna",
+   "title": "„Opracowanie i dostarczenie produktów i analiz fotogrametrycznych”",
+   "buyer": "Gmina Dąbrowa Górnicza (Dąbrowa Górnicza)",
    "published": "2026-12-31",
-   "deadline": "2027-01-18",
+   "deadline": "2027-01-11",
    "cpv": [
-    "34900000",
-    "35000000",
-    "35120000"
+    "71355100",
+    "72310000",
+    "72320000",
+    "72415000"
    ],
-   "link": "https://ted.europa.eu/en/notice/-/detail/911470-2026",
+   "link": "https://ezamowienia.gov.pl/mo-client-board/bzp/notice-details/id/08df672a-b847-3a81-2a2b-3b0001db1743",
    "match": [
-    "dron: „BSP“"
-   ],
-   "notice_type": "cn-standard"
-  },
-  {
-   "id": "TED-911431-2026",
-   "source": "TED",
-   "country": "PL",
-   "title": "Poland – Electronic warfare systems and counter measures – Dostawa stacjonarnego urządzenia do detekcji i neutralizacji bezzałogowych statków powietrznych",
-   "buyer": "Komenda Stołeczna Policji",
-   "published": "2026-12-31",
-   "deadline": "2027-02-04",
-   "cpv": [
-    "35721000",
-    "35730000"
-   ],
-   "link": "https://ted.europa.eu/en/notice/-/detail/911431-2026",
-   "match": [
-    "dron: „bezzałogow“"
-   ],
-   "notice_type": "cn-standard"
-  },
-  {
-   "id": "TED-910735-2026",
-   "source": "TED",
-   "country": "PL",
-   "title": "Poland – Teaching supplies – „Nasze Krosno zielone, przedsiębiorcze i współzarządzane z mieszkańcami” - Krosno miastem talentów. Dostawa sprzętu i wyposażenia do pracowni zawodowych. Część I - IX",
-   "buyer": "Gmina Miasto Krosno",
-   "published": "2026-12-31",
-   "deadline": "",
-   "cpv": [
-    "16160000",
-    "30231320",
-    "34110000",
-    "38540000",
-    "39162100",
-    "39162110",
-    "39220000",
-    "39312000"
-   ],
-   "link": "https://ted.europa.eu/en/notice/-/detail/910735-2026",
-   "match": [
-    "dron: „Bezzałogow“"
-   ],
-   "notice_type": "can-standard"
-  },
-  {
-   "id": "TED-910698-2026",
-   "source": "TED",
-   "country": "PL",
-   "title": "Poland – Radio, television, communication, telecommunication and related equipment – Dostawa systemu łączności, w tym radiotelefonów, akumulatorów do radiotelefonów, ładowarek stanowiskowych, megafonów, zestawów z mikrofonem kostnym oraz akumulatorów do drona w ramach realizacji Programu Ochrony Ludności i Obrony Cywilnej na lata 2025-2026",
-   "buyer": "Gmina Wrocław - Urząd Miejski Wrocławia",
-   "published": "2026-12-31",
-   "deadline": "",
-   "cpv": [
-    "31158000",
-    "31430000",
-    "32000000",
-    "32343100",
-    "32500000"
-   ],
-   "link": "https://ted.europa.eu/en/notice/-/detail/910698-2026",
-   "match": [
-    "dron: „dron“"
-   ],
-   "notice_type": "can-standard"
+    "mapovanie: „fotogram“"
+   ]
   }
  ]
 }
