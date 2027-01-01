@@ -1,5 +1,5 @@
 {
- "run_at": "2027-01-01T06:56:23+00:00",
+ "run_at": "2027-01-01T10:01:54+00:00",
  "date": "2027-01-01",
  "window_from": "2026-12-28",
  "first_run": false,
@@ -8,23 +8,25 @@
    "status": "ok",
    "matches": 16,
    "read": null,
-   "seconds": 8
+   "seconds": 14
   },
   "DE oeffentlichevergabe.de": {
-   "status": "chyba",
-   "error": "oeffentlichevergabe.de HTTP 0 pre 2026-12-31"
+   "status": "ok",
+   "matches": 0,
+   "read": 711,
+   "seconds": 14
   },
   "PL BZP": {
    "status": "ok",
    "matches": 4,
    "read": 2587,
-   "seconds": 90
+   "seconds": 95
   },
   "CH simap": {
    "status": "ok",
    "matches": 0,
    "read": 0,
-   "seconds": 34
+   "seconds": 336
   },
   "SK ÚVO vestník": {
    "status": "ok",
