@@ -1,32 +1,32 @@
 {
- "run_at": "2027-01-01T10:01:54+00:00",
- "date": "2027-01-01",
- "window_from": "2026-12-28",
+ "run_at": "2027-01-02T09:22:15+00:00",
+ "date": "2027-01-02",
+ "window_from": "2026-12-29",
  "first_run": false,
  "sources": {
   "TED": {
    "status": "ok",
-   "matches": 16,
+   "matches": 15,
    "read": null,
-   "seconds": 14
+   "seconds": 15
   },
   "DE oeffentlichevergabe.de": {
    "status": "ok",
    "matches": 0,
-   "read": 711,
+   "read": 719,
    "seconds": 14
   },
   "PL BZP": {
    "status": "ok",
    "matches": 4,
-   "read": 2587,
-   "seconds": 95
+   "read": 2060,
+   "seconds": 76
   },
   "CH simap": {
    "status": "ok",
    "matches": 0,
    "read": 0,
-   "seconds": 336
+   "seconds": 169
   },
   "SK ÚVO vestník": {
    "status": "ok",
@@ -41,47 +41,6 @@
    "status": "vypnuté (chýba API kľúč)"
   }
  },
- "new_count": 2,
- "new": [
-  {
-   "id": "PL-2026/BZP00628235",
-   "source": "BZP",
-   "country": "PL",
-   "title": "Kursy i szkolenia – projekt „Podniesienie jakości szkolnictwa zawodowego na terenie Powiatu Słupskiego na potrzeby rynku pracy (przedsięwzięcie II)” – etap 3",
-   "buyer": "POWIAT SŁUPSKI (Słupsk)",
-   "published": "2026-12-31",
-   "deadline": "2027-01-15",
-   "cpv": [
-    "80000000",
-    "80411000",
-    "80500000",
-    "80530000",
-    "80533100",
-    "80580000"
-   ],
-   "link": "https://ezamowienia.gov.pl/mo-client-board/bzp/notice-details/id/08df6728-1acf-66ba-2a2b-3b0001db1695",
-   "match": [
-    "dron v texte oznámenia: „dron“"
-   ]
-  },
-  {
-   "id": "PL-2026/BZP00628396",
-   "source": "BZP",
-   "country": "PL",
-   "title": "„Opracowanie i dostarczenie produktów i analiz fotogrametrycznych”",
-   "buyer": "Gmina Dąbrowa Górnicza (Dąbrowa Górnicza)",
-   "published": "2026-12-31",
-   "deadline": "2027-01-11",
-   "cpv": [
-    "71355100",
-    "72310000",
-    "72320000",
-    "72415000"
-   ],
-   "link": "https://ezamowienia.gov.pl/mo-client-board/bzp/notice-details/id/08df672a-b847-3a81-2a2b-3b0001db1743",
-   "match": [
-    "mapovanie: „fotogram“"
-   ]
-  }
- ]
+ "new_count": 0,
+ "new": []
 }
